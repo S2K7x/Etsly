@@ -1,5 +1,5 @@
 # Commandes du projet
-GODOT = sh outils/godot.sh
+LANCE = sh outils/godot.sh
 .PHONY: check rapide test robot photos dessins sons jouer web ios simulateur android
 
 check:      ## tout vérifier (obligatoire avant de garder un changement)
@@ -7,9 +7,9 @@ check:      ## tout vérifier (obligatoire avant de garder un changement)
 rapide:     ## traductions, compilation et tests unitaires
 	@RAPIDE=1 sh outils/verifie.sh
 test:       ## tests unitaires seuls
-	@$(GODOT) 120 --headless --path . -s addons/gut/gut_cmdln.gd
+	@$(LANCE) 120 --headless --path . -s addons/gut/gut_cmdln.gd
 robot:      ## simuler 1 000 vies et écrire rapports/robot.md
-	@$(GODOT) 200 --headless --path . -s tests/robot.gd -- 1000
+	@$(LANCE) 200 --headless --path . -s tests/robot.gd -- 1000
 photos:     ## captures des écrans : make photos L=he
 	@sh outils/photos.sh rapports/photos $(or $(L),fr)
 dessins:    ## redessiner toutes les images

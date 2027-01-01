@@ -45,6 +45,7 @@ Une branche et une pull request par tâche ; Shai fusionne. Jamais de push forc�
 
 ## Pièges connus
 
+- `outils/verifie.sh` ne doit jamais dire « ok » si Godot ne s'est pas lancé. Le tester avec `GODOT=/rien make check`.
 - `var x := d.truc < 3` ne compile pas (`d` est un dictionnaire) : écrire le type.
 - GUT ignore en silence un fichier de test cassé : `outils/verifie.sh` compte les fichiers.
 - Un signe absent de la police (✓, →, U+202F) devient un carré sur le web. Un test le refuse : utiliser une icône.

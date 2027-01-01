@@ -13,8 +13,8 @@ etape "Traductions de l'interface"
 if python3 outils/trad.py >"$T/a" 2>&1; then ok "$(cat "$T/a")"; else rate x "$T/a"; fi
 
 etape "Import et compilation"
-sh outils/godot.sh 90 --headless --path . --import >"$T/b" 2>&1
-if grep -qE 'SCRIPT ERROR|Parse Error|^ERROR' "$T/b"; then rate x "$T/b"; else ok ""; fi
+sh outils/godot.sh 90 --headless --path . --import >"$T/b" 2>&1; C=$?
+if [ $C -ne 0 ] || grep -qE 'SCRIPT ERROR|Parse Error|^ERROR' "$T/b"; then rate x "$T/b"; else ok ""; fi
 
 etape "Tests unitaires"
 sh outils/godot.sh 120 --headless --path . -s addons/gut/gut_cmdln.gd >"$T/c" 2>&1; C=$?
