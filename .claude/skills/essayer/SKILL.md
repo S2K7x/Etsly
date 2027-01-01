@@ -11,6 +11,7 @@ description: Lance Etsly pour de vrai (Mac, web, émulateur Android, simulateur 
 | Web | `make web`, puis `python3 outils/serveur.py` : http://localhost:8090 |
 | Téléphone, même Wi-Fi | `python3 outils/serveur.py --telephone` : adresse HTTPS, accepter l'avertissement |
 | Android | `make android`, puis `sh outils/android_essai.sh [appareil]` |
+| Vrai iPhone | `make ios`, brancher l'iPhone, ouvrir `build/ios/etsly.xcodeproj`, choisir l'iPhone, bouton Lancer |
 | iPhone simulé | `make ios && make simulateur`, puis `xcrun simctl install booted build/simulateur/etsly.app` |
 
 Pièges :

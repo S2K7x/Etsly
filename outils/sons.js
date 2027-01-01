@@ -5,7 +5,8 @@ const wav = (nom, d) => { const b = Buffer.alloc(44 + d.length * 2); b.write('RI
 const hz = n => 440 * 2 ** ((n - 69) / 12);
 // une note : triangle doux + octave, attaque courte, chute exponentielle
 const note = (d, t0, n, dur, vol, forme = 'tri') => { for (let i = 0; i < dur * F; i++) { const k = (t0 * F | 0) + i; if (k >= d.length) break; const t = i / F, p = t * hz(n) % 1, tri = 4 * Math.abs(p - .5) - 1, s = forme === 'tri' ? tri : forme === 'sin' ? Math.sin(t * hz(n) * 6.283) : p < .25 ? .6 : -.6; d[k] += s * vol * Math.min(1, t * 120) * Math.exp(-t * 4.2 / dur) * Math.min(1, (dur - t) * 60); } };
-const bruit = (d, t0, dur, vol, g) => { let v = 0, s = g; for (let i = 0; i < dur * F; i++) { s = s * 16807 % 2147483647; v += ((s / 1073741823 - 1) - v) * .35; d[(t0 * F | 0) + i] += v * vol * Math.exp(-i / F * 7 / dur); } };
+// bruit : 3 millisecondes de montée, sinon le haut-parleur fait un « clic »
+const bruit = (d, t0, dur, vol, g) => { let v = 0, s = g; for (let i = 0; i < dur * F; i++) { s = s * 16807 % 2147483647; v += ((s / 1073741823 - 1) - v) * .35; d[(t0 * F | 0) + i] += v * vol * Math.min(1, i / F / .003) * Math.exp(-i / F * 7 / dur); } };
 const son = (nom, dur, f) => { const d = new Array(dur * F | 0).fill(0); f(d); wav(nom, d); };
 son('clic', .07, d => note(d, 0, 84, .06, .35));
 son('ouvre', .2, d => { note(d, 0, 72, .1, .25); note(d, .05, 79, .14, .25); });

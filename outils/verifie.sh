@@ -27,9 +27,11 @@ if [ -z "${RAPIDE:-}" ]; then
 etape "1 000 vies simulées"
 if sh outils/godot.sh 200 --headless --path . -s tests/robot.gd -- ${VIES:-1000} >"$T/d" 2>&1 && ! grep -q 'SCRIPT ERROR' "$T/d"; then ok ""; else rate x "$T/d"; fi
 
-for L in fr en he; do
-  etape "Partie jouée à l'écran ($L)"
-  if LANGUE=$L JOURS=8 sh outils/godot.sh 170 --headless --path . res://tests/parcours.tscn >"$T/e" 2>&1 && grep -q "Parcours $L : ok" "$T/e" && ! grep -qE 'SCRIPT ERROR|^ERROR' "$T/e"; then ok ""; else rate x "$T/e"; fi
+# Le dernier passage reprend l'anglais, aux mots les plus longs, en grands textes.
+for P in fr en he en+; do
+  L=${P%+}; G=; [ "$P" = "$L" ] || G=1
+  etape "Partie jouée à l'écran ($P)"
+  if GROS=$G LANGUE=$L JOURS=8 sh outils/godot.sh 170 --headless --path . res://tests/parcours.tscn >"$T/e" 2>&1 && grep -q "Parcours $L : ok" "$T/e" && ! grep -qE 'SCRIPT ERROR|^ERROR' "$T/e"; then ok ""; else rate x "$T/e"; fi
 done
 
 etape "3 000 appuis au hasard"

@@ -755,7 +755,7 @@ func _maj_deco() -> void:
 func _boutique(c: Control) -> void:
 	var rs := ScrollContainer.new()
 	rs.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-	rs.custom_minimum_size.y = 70
+	rs.custom_minimum_size.y = UI.DOIGT + 6
 	var r := UI.rang(6)
 	rs.add_child(r)
 	for k in Mots.RAYONS:

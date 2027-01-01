@@ -19,6 +19,7 @@ func _ready() -> void:
 	Reglages.musique = false
 	Reglages.gros_texte = OS.get_environment("GROS") != ""
 	Reglages.appliquer()
+	get_window().size = Vector2i(393, 852)   # la forme d'un iPhone, même sans écran
 	app = load("res://scenes/principal.tscn").instantiate()
 	add_child(app)
 	await attendre(.4)
@@ -38,11 +39,53 @@ func attendre(s: float) -> void:
 	await get_tree().create_timer(s).timeout
 
 func photo(nom: String) -> void:
+	await get_tree().process_frame
+	lisible(nom)
 	if photos == "" or DisplayServer.get_name() == "headless": return
 	await attendre(.25)
 	n_photo += 1
 	RenderingServer.force_draw(false)
 	get_viewport().get_texture().get_image().save_png("%s/%s_%02d_%s.png" % [photos, Reglages.langue, n_photo, nom])
+
+## Lisible sur un téléphone : 720 unités du jeu = environ 390 points d'iPhone.
+## Texte d'au moins 11 points, contraste d'au moins 4,5, bouton d'au moins 44 points, aucun mot coupé.
+func lisible(ecran: String) -> void:
+	for l: Label in app.find_children("*", "Label", true, false):
+		if not l.is_visible_in_tree() or l.text.strip_edges() == "": continue
+		var n := l.get_theme_font_size("font_size")
+		if n < 21: defaut("texte trop petit (%d)" % n, ecran, l.text)
+		if l.clip_text and l.get_theme_font("font").get_string_size(l.text, HORIZONTAL_ALIGNMENT_LEFT, -1, n).x > l.size.x + 1: defaut("texte coupé", ecran, l.text)
+		var f := fond(l)
+		if f.a > .99:
+			var c := contraste(l.get_theme_color("font_color"), f)
+			if c < 4.5: defaut("contraste %.1f" % c, ecran, l.text)
+	for b in boutons():
+		var q: Vector2 = b[1].size
+		if minf(q.x, q.y) < 80: defaut("bouton trop petit (%d x %d)" % [q.x, q.y], ecran, b[0])
+
+func defaut(quoi: String, ecran: String, texte: String) -> void:
+	var s := "%s, écran %s : %s" % [quoi, ecran, texte.left(40)]
+	if not rates.has(s): rates.append(s)
+
+## Couleur du cadre derrière un texte (transparent si on ne sait pas).
+func fond(l: Control) -> Color:
+	var p: Node = l.get_parent()
+	while p and p != app:
+		var s: StyleBox = null
+		if p.has_meta("bouton"):
+			var b: Button = p.get_meta("bouton")
+			s = b.get_theme_stylebox("disabled" if b.disabled else "normal")
+		elif p is PanelContainer: s = p.get_theme_stylebox("panel")
+		if s is StyleBoxTexture:
+			var i: Image = s.texture.get_image()
+			return i.get_pixel(i.get_width() / 2, i.get_height() / 2)
+		p = p.get_parent()
+	return Color.TRANSPARENT
+
+func contraste(a: Color, b: Color) -> float:
+	var x := a.srgb_to_linear().get_luminance()
+	var y := b.srgb_to_linear().get_luminance()
+	return (maxf(x, y) + .05) / (minf(x, y) + .05)
 
 func clic(p: Vector2) -> void:
 	for bas in [true, false]:

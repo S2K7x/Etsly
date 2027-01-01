@@ -6,7 +6,7 @@ cv|Un CV raconte des preuves|Une activité, un coup de main ou un projet sont de
 credit|Le coût total d'un crédit|Regarde le total à rembourser, pas seulement la petite somme de chaque mois.
 occasion|Neuf ou occasion|L'occasion coûte moins cher au départ. Un vieil appareil peut consommer plus.
 engagement|L'engagement|Partir avant la fin d'un contrat peut coûter cher. La durée se lit avant de signer.
-decouvert|Le découvert|Passer sous zéro peut ajouter des frais. Plus on prévient tôt, plus on a de solutions.
+decouvert|Le découvert|Passer sous zéro peut coûter des frais, ou faire refuser un paiement. Plus on prévient tôt, plus on a de solutions.
 hameconnage|Le faux message|Il te presse et te donne un lien. Passe plutôt par le site ou l'appli que tu connais déjà.
 voix|Une voix peut être copiée|Une voix connue ne prouve plus rien. Raccroche, puis rappelle la personne sur son vrai numéro.
 motdepasse|Un mot de passe par compte|S'il est volé à un endroit, les autres restent fermés. Long vaut mieux que compliqué. Un gestionnaire s'en souvient pour toi.
@@ -17,7 +17,7 @@ proprietaire|Qui répare quoi ?|Le locataire entretient. Les grosses réparation
 assurance|À quoi sert une assurance|Tu paies un peu souvent, pour ne pas payer énormément un jour. Lis ce qui n'est pas couvert. Dans certains pays, elle est obligatoire quand on loue.
 coussin|Le coussin de sécurité|Un peu d'argent mis de côté transforme une catastrophe en simple contrariété.
 budget|Faire un budget|D'abord ce qui est obligatoire, puis le coussin, puis les envies. Il existe des aides gratuites.
-fiche_paie|Brut et net|Le brut est le salaire avant les retenues. Le net est ce qui arrive sur ton compte. Une erreur se corrige si tu la signales.
+fiche_paie|Brut et net|Le brut est le salaire avant les retenues. Le net est ce qui arrive sur ton compte. Tu vois une erreur ? Signale-la vite, par écrit.
 droits|Tes heures ont des règles|Repos, heures en plus, contrat : la loi fixe des limites. Elles changent selon le pays.
 essai|L'essai gratuit|Beaucoup d'essais deviennent payants tout seuls. Mets un rappel deux jours avant la fin.
 prix|Le faux prix barré|Un compte à rebours sert à t'empêcher de comparer. Cherche le prix ailleurs avant.

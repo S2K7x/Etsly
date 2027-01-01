@@ -1,6 +1,6 @@
 # Plan marketing
 
-Statut : **proposition**. Rien n'est publié, envoyé ou payé sans l'accord de Shai pour cette action. Dépend de Q1 (public) et Q2 (nom).
+Statut : **proposition**. Rien n'est publié, envoyé ou payé sans l'accord de Shai pour cette action. Public : 15-25 ans. Dépend encore de Q2 (nom).
 
 ## La promesse, 3 versions à tester
 1. « Le jeu où ta vraie vie fait grandir ta maison. »
@@ -33,5 +33,5 @@ On compte les enregistrements et les installations, pas seulement les vues. La f
 ## Prudence
 - Un développeur d'app d'habitudes raconte environ 20 000 $ dépensés sur Instagram pour 50 abonnés : **petits essais d'abord**.
 - Pas de faux avis, pas de faux témoignages, pas de promesse de richesse, de santé ou de perte de poids.
-- Pas de publicité ciblant des enfants. Accord des parents pour filmer un mineur.
+- Pas de publicité ciblant des mineurs. Accord des parents pour filmer un mineur.
 - Une communauté comme Reddit interdit souvent la promotion : lire les règles et participer pour de vrai.

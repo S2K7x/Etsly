@@ -21,3 +21,14 @@ func test_musique_suit_le_reglage() -> void:
 	Son._regler()
 	assert_false(Son._musique.playing)
 	Reglages.musique = avant
+
+## Un son qui commence ou finit loin de zéro fait un petit « clic » dans le haut-parleur.
+func test_sons_sans_clic() -> void:
+	var vus := 0
+	for f in DirAccess.get_files_at("res://assets/sons"):
+		if f.get_extension() != "wav": continue
+		vus += 1
+		var b := FileAccess.get_file_as_bytes("res://assets/sons/" + f)
+		assert_lt(absi(b.decode_s16(44)), 330, f + " : début trop brusque")
+		assert_lt(absi(b.decode_s16(b.size() - 2)), 330, f + " : fin trop brusque")
+	assert_gt(vus, 10)
