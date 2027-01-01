@@ -1,0 +1,102 @@
+// id | name | detail. Same ids as the French tables.
+[objets]
+matelas|Floor mattress
+lit|Single bed
+lit_double|Big bed
+frigo_vieux|Old fridge
+frigo|Energy-saving fridge
+cuisine|Kitchen corner
+cafe|Coffee machine
+machine_laver|Washing machine
+ordi_carton|Computer on a box
+bureau|Desk
+chaise|Chair
+etabli|Workbench
+biblio|Bookcase
+canape|Sofa
+fauteuil|Armchair
+table_basse|Coffee table
+table|Table
+tele|TV
+enceinte|Speaker
+commode|Chest of drawers
+armoire|Wardrobe
+plante|Small plant
+grande_plante|Big plant
+cactus|Cactus
+aquarium|Fish tank
+chat|Cat
+guitare|Guitar
+synthe|Synth
+chevalet|Easel
+velo|Bike
+tapis_yoga|Exercise mat
+lampadaire|Floor lamp
+tapis|Large rug
+tapis_rond|Round rug
+affiche|Poster
+tableau|Painting
+miroir|Mirror
+horloge|Clock
+etagere|Shelf
+guirlande|Fairy lights
+cartons|Boxes
+[contrats]
+tel|Plan + new phone|24-month commitment.
+tel_libre|No-commitment plan|You can leave whenever you like.
+assurance|Home insurance|Helps pay for big damage.
+stream|Video subscription|Renews by itself.
+sport|Gym|12-month commitment.
+croquettes|Cat food|A cat eats every day.
+credit|Paying in 6 parts|In total, you pay more than the price on the tag.
+[metiers]
+cuisine|Kitchen helper|Prep, taste, keep up the pace.
+boutique|Shop assistant|Welcome, advise, run the till.
+velo|Bike mechanic|Find the fault, fix it, explain it.
+animaux|Veterinary assistant|Calm the animals, help with care.
+cyber|IT support and cybersecurity|Help people, spot attacks.
+[reves]
+resto|Open my food truck|Your cooking, your rules, your queue.|Create my recipe|You fail three times. The fourth time, Noam takes seconds.|Feed the neighbourhood|Twenty people, nineteen different opinions. You write it all down.|Work out my prices|Ingredients, fuel, packaging, your time: the real price wasn't the one you thought.|Find a truck|It's old and it's noisy. It's yours.|The first service|At noon, the queue goes round the corner.
+veto|Become a vet|Long studies, and animals that count on you.|Spend a day at the shelter|You clean a lot and cuddle a little. You want to come back.|Get back into science|You open a biology book again. This time, you know why.|Shadow a vet|She talks to humans as much as to animals. You hadn't expected that.|Put my application together|Letters, grades, evidence: you tell the story of your path.|Get into vet school|Your name is on the list. The studies begin, and they'll be long.
+voyage|Go on a big trip|Three months, one bag, people you haven't met yet.|Choose my route|You wanted to see everything. You keep three countries.|Learn to get by|Thirty sentences in another language. Enough to eat and to laugh.|Go away for a weekend, on my own|You miss a bus. You find something better.|Papers and health|Papers, health, insurance: the part nobody posts photos of.|Departure day|The bag is too heavy. You smile anyway.
+musique|Live from my music|A song, then a stage, then an audience.|Finish a song|It lasts two minutes. It's finished, and that's rare.|Play for friends|Your voice shakes at first. Nobody leaves.|Record three tracks|You finally hear what other people hear.|Understand my rights|Who wrote it, who plays, who gets what: you have it put in writing.|My first real stage|A hundred people. A girl in the front row already knows the chorus.
+[departs]
+quartier|The medium-sized town|Average rent, friends nearby.
+metropole|The big city|Everything costs more, and pay is higher.
+village|The small town|Gentle rent, lower pay, everyone knows everyone.
+[personnes]
+rosa|Rosa|Your aunt
+noam|Noam|Your friend since school
+lina|Lina|Your neighbour
+adler|Mr Adler|The landlord
+[notions]
+cuisiner|Cooking costs less|A home-made dish often gives a second portion. Ordering in saves time, and that time has a price.
+bouger|Walking counts|Even a short walk helps you feel better.
+sommeil|Sleep needs preparing|From 18, 7 hours or more are recommended. Between 13 and 17, 8 to 10 hours.
+cv|A CV shows evidence|An activity, a helping hand or a project all count as experience. One precise example beats an adjective.
+credit|The total cost of credit|Look at the total to pay back, not just the small monthly amount.
+occasion|New or second-hand|Second-hand costs less at first. An old appliance may use more power.
+engagement|Commitment|Leaving a contract early can be expensive. Read the length before you sign.
+decouvert|The overdraft|Going below zero can add fees. The earlier you tell someone, the more solutions there are.
+hameconnage|The fake message|It rushes you and gives you a link. Use the site or app you already know instead.
+voix|A voice can be copied|A familiar voice doesn't prove anything any more. Hang up, then call the person back on their real number.
+motdepasse|One password per account|If one gets stolen, the others stay locked. Long beats complicated. A password manager remembers them for you.
+source|Go back to the source|Who said it first? When? A fake screenshot takes a minute to make.
+image|Your image belongs to you|You can ask for a photo to be taken down. The exact rules depend on the country.
+etat_lieux|The move-in inspection|You note and photograph the state of the home when you arrive. It's your proof when you leave.
+proprietaire|Who fixes what?|The tenant looks after the place. Big repairs are often for the landlord. Your contract and your country have the details.
+assurance|What insurance is for|You pay a little often, so you don't pay a fortune one day. Read what isn't covered. In some countries, tenants must have it.
+coussin|The safety cushion|A little money set aside turns a disaster into a nuisance.
+budget|Making a budget|First what you must pay, then the cushion, then the treats. Free help exists.
+fiche_paie|Gross and net|Gross is your pay before deductions. Net is what reaches your account. A mistake gets fixed if you point it out.
+droits|Your hours have rules|Rest, extra hours, contract: the law sets limits. They depend on the country.
+essai|The free trial|Many trials start charging by themselves. Set a reminder two days before the end.
+prix|The fake crossed-out price|A countdown is there to stop you comparing. Check the price elsewhere first.
+dates|Two different dates|“Use by” is about safety. “Best before” is about taste. A good smell proves nothing.
+brulure|A burn|Cool running water, 20 minutes, no ice and no butter. If it's large, deep or on the face: emergency care.
+secours|Calling for help|Say where you are and what you see, and don't hang up first. Learn your country's emergency number.
+lessive|Read the label|Temperature and drying are on the clothing label.
+veille|The silent power eaters|An old fridge or a forgotten heater costs money every day, even when you're not thinking about it.
+parler|Talk to someone|When it lasts, someone close, a doctor or a helpline can help. Asking isn't a weakness.
+dire_non|Saying no without breaking things|“I can't, but I can do this” keeps the bond and protects your time.
+ecrit|Put it in writing|A message that sums up an agreement avoids many arguments.

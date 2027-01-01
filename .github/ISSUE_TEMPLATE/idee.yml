@@ -1,0 +1,11 @@
+name: Idée
+description: Proposer une amélioration
+labels: [idée]
+body:
+  - type: textarea
+    id: probleme
+    attributes: {label: "Quel problème cela règle-t-il ?"}
+    validations: {required: true}
+  - type: textarea
+    id: idee
+    attributes: {label: "Ton idée"}

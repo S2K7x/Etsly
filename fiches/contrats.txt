@@ -1,0 +1,8 @@
+// id | nom | prix par mois | durée en mois (0 = libre) | détail
+tel|Forfait + téléphone neuf|16|24|Engagement de 24 mois.
+tel_libre|Forfait sans engagement|9|0|Tu peux partir quand tu veux.
+assurance|Assurance logement|6|0|Aide à payer les gros dégâts.
+stream|Abonnement vidéo|8|0|Se renouvelle tout seul.
+sport|Salle de sport|12|12|Engagement de 12 mois.
+croquettes|Nourriture du chat|5|0|Un chat mange tous les jours.
+credit|Achat en 6 fois|0|6|Au total, tu paies plus que le prix affiché.

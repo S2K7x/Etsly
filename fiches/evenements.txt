@@ -1,0 +1,463 @@
+// Format : docs/FICHES.md. Aucun choix ne doit être « le bon » évident. Tutoiement, sans genre.
+
+# forfait | - | une poids:60 jour>=2
+T Ta carte prépayée est vide
+? Deux offres : un téléphone neuf avec 24 mois d'engagement, ou un forfait simple avec ton vieux téléphone.
+- Téléphone neuf, 24 mois | k:tel m+10 n:engagement | L'écran brille. Le contrat aussi, mais en tout petit.
+- Forfait simple, sans engagement | k:tel_libre m-1 | Ton vieux téléphone rame un peu. Ta facture aussi, mais vers le bas.
+- Rien pour l'instant, juste le wifi | d:sans_forfait p-5 n:budget | Gratuit. Mais tes potes te croient parfois sur la lune.
+
+# forfait_moins_cher | noam | une poids:25 contrat:tel mois>=3
+T Noam paie moitié moins
+? « Pour le même forfait, tu paies presque le double ! » Il te reste beaucoup de mois d'engagement.
+- Appeler pour négocier | t-1 h:50:negocier_oui:negocier_non c:relation+2 | Musique d'attente. Longue musique d'attente.
+- Partir tout de suite et payer la sortie | a-90 xk:tel k:tel_libre n:engagement | Ça pique aujourd'hui. Les prochains mois seront plus légers.
+- Laisser tomber, ton téléphone te plaît | m+2 | Tu profites de l'écran. C'est aussi un choix.
+
+# negocier_oui | - | suivi
+T « On peut faire un geste »
+? La personne au téléphone propose un crédit sur ta facture, ou un petit cadeau.
+- Prendre l'argent | a+32 m+3 | Demander n'a rien coûté.
+- Prendre l'enceinte offerte | o:enceinte m+4 | Elle fait un peu trop de basses. Parfait.
+
+# negocier_non | - | suivi
+T « Le contrat, c'est le contrat »
+? Rien à faire pour aujourd'hui.
+- Noter la date de fin | n:engagement c:gestion+2 | Dans ton agenda, ce jour-là s'appelle « liberté ».
+- Râler un bon coup avec Noam | m+4 lien:noam+3 | Ça ne change pas le prix. Ça change la soirée.
+
+# sms_colis | inconnu | poids:16 jour>=3
+T Un SMS pour ton colis
+? « Livraison bloquée. Payez 2 pièces de frais ici. » Justement, tu attends vraiment un colis.
+- Payer les 2 pièces, c'est rien | a-2 s:carte_piratee@2 | La page ressemble à la vraie. Ton colis arrive demain, promis.
+- Aller voir sur l'appli du transporteur | t-1 n:hameconnage c:technique+2 | L'appli dit : livraison demain, rien à payer. Le SMS mentait.
+- Supprimer le message | s:colis_retour@3 | Supprimé. Tu verras bien.
+
+# carte_piratee | - | suivi
+T 45 pièces ont disparu
+? Un achat que tu n'as jamais fait. Il y a eu ce SMS, l'autre jour…
+- Bloquer la carte et prévenir la banque | t-1 e-8 n:hameconnage c:gestion+2 | Une heure au téléphone. La banque rend l'argent. Tu changes de carte, et tu connais le truc maintenant.
+- Attendre de voir si ça s'arrête | dette+45 s:carte_encore@4 | Tu regardes ton compte trois fois par jour.
+
+# carte_encore | - | suivi
+T Ça ne s'est pas arrêté
+? Encore 20 pièces. Quelqu'un, quelque part, mange très bien grâce à toi.
+- Bloquer la carte maintenant | t-1 dette+20 n:hameconnage c:gestion+3 | C'est fini. Plus tôt, ça aurait coûté moins.
+- Demander à Lina de t'aider | dette+20 lien:lina+6 p+2 n:hameconnage | Elle a vécu la même chose. Vous faites l'appel ensemble.
+
+# colis_retour | - | suivi
+T Un vrai avis de passage
+? Le colis existait ! Il t'attend au point relais, à l'autre bout du quartier.
+- Y aller à pied | t-1 m+5 | Dedans : un tapis de bain. Tu avais oublié.
+- Le laisser repartir | m-3 a+6 | On te rembourse. Presque tout.
+
+# fuite | - | une poids:18 jour>=5
+T Ça goutte sous l'évier
+? Ploc. Ploc. Une petite flaque avance vers tes chaussures.
+- Écrire à M. Adler, le propriétaire | s:fuite_suite@3 m-3 n:proprietaire | « Je passe bientôt. » Bientôt, c'est quand ?
+- {comp:technique>=1} Réparer le joint toi-même | t-1 a-4 c:technique+5 m+6 | Un joint à 4 pièces. Ça ressemble un peu à de la magie.
+- Appeler un plombier | a-42 m+2 | Dix minutes de travail. Tu regardes la facture plus longtemps.
+
+# fuite_suite | adler | suivi
+T M. Adler est là
+? « Le joint est vieux, c'est pour moi. Mais votre bassine débordait : le parquet a gonflé. »
+- Montrer le message envoyé il y a trois jours | n:ecrit lien:adler+4 m+3 | Il lit la date. « Bon. C'est pour moi aussi. »
+- Partager les frais pour rester en bons termes | a-15 lien:adler+12 | Il te prête sa perceuse, avec un petit sourire.
+
+# etat_lieux | adler | une poids:80 jour>=2 jour<12
+T L'état des lieux
+? M. Adler te tend une feuille : « Tout est en bon état, signez ici. » Tu vois une tache au mur.
+- Signer, tu as mille choses à faire | d:lieux_vite m+3 lien:adler+4 | Deux minutes. Il te souhaite la bienvenue.
+- Tout regarder et prendre des photos | t-1 d:lieux_photos n:etat_lieux | Une tache, deux rayures, un volet fatigué. C'est noté.
+- Signer, mais ajouter la tache au stylo | d:lieux_tache lien:adler-2 n:etat_lieux | « Vous êtes du genre précis, vous. »
+
+# mur_tache | adler | une poids:40 mois>=5
+T « Cette tache, c'est vous »
+? M. Adler passe vérifier le logement. Il montre le mur et demande 45 pièces.
+- {drapeau:lieux_photos} Montrer tes photos du premier jour | m+6 n:etat_lieux | Date, heure, tache. Il range son carnet.
+- {drapeau:lieux_tache} Relire la feuille ensemble | m+4 n:etat_lieux | C'est écrit de ta main, et il a signé.
+- Payer pour avoir la paix | a-45 lien:adler+5 n:etat_lieux | La paix a un prix. Le tien est de 45.
+- Repeindre avec un vieux pot trouvé à la cave | t-1 e-14 c:technique+3 n:etat_lieux | Le mur est mieux qu'avant. Ton pantalon, non.
+
+# fete_lina | lina | poids:16 jour>=4
+T Minuit, la musique monte
+? C'est l'anniversaire de Lina, juste au-dessus. Demain, tu te lèves tôt.
+- Monter avec des chips | e-16 m+12 lien:lina+12 p+5 | Tu connais maintenant tout l'immeuble. Et toutes les chansons.
+- Lui écrire gentiment | lien:lina+3 e-4 n:dire_non | « Oups ! On baisse à une heure. » À une heure dix, c'est calme.
+- Mettre un oreiller sur ta tête | e-10 m+2 | L'oreiller a le sens du rythme.
+
+# noam_pret | noam | une poids:18 mois>=2 argent>=60
+T Noam a besoin de 40 pièces
+? « Je te rends ça la semaine prochaine, promis. » Il a l'air gêné.
+- Prêter les 40 | a-40 lien:noam+10 s:noam_rend/noam_rend/noam_oublie@7 | Il te serre dans ses bras, trop longtemps.
+- Donner 15, sans rien attendre | a-15 lien:noam+7 n:dire_non | Pas de dette entre vous. Juste un coup de main.
+- Dire que ce n'est pas possible | lien:noam-4 m-3 n:dire_non | Il dit « je comprends ». Il comprend, mais un peu plus tard.
+
+# noam_rend | noam | suivi
+T Noam te rend l'argent
+? 40 pièces pile, et un paquet de gâteaux.
+- Partager les gâteaux | a+40 m+8 lien:noam+5 | Il en mange les trois quarts.
+- Garder les gâteaux pour ce soir | a+40 m+5 e+4 | Ton toi du soir te dit merci.
+
+# noam_oublie | noam | suivi
+T Noam ne parle plus des 40 pièces
+? Il poste des photos d'un concert. Hum.
+- Lui en parler franchement | a+25 lien:noam-2 c:relation+4 n:ecrit | Il rougit. Il te rend 25, le reste suivra… peut-être.
+- Laisser passer | m-6 lien:noam+2 n:ecrit | Tu te tais. Ça te gratte un peu.
+
+# poulet | - | poids:14 jour>=3
+T Le poulet du frigo
+? « À consommer jusqu'au… hier. » Il sent bon. Il a coûté 9 pièces.
+- Bien le cuire et le manger | e+6 a+5 s:poulet_ok/malade@1 n:dates | Très cuit. Trop cuit. Bon.
+- Le jeter et manger des pâtes | m-3 n:dates | Adieu, poulet.
+- Demander à Rosa | lien:rosa+4 n:dates e-4 m-3 | « Le yaourt, oui. Le poulet, non ! » Tu en as pour vingt minutes d'appel.
+
+# poulet_ok | - | suivi
+T Ton ventre va bien
+? Rien. Tu as eu de la chance, cette fois.
+- Regarder les dates dans le frigo | c:cuisine+3 | Deux yaourts survivront. Un jambon, non.
+- Passer à autre chose | m+2 | La vie continue.
+
+# malade | - | suivi
+T Nuit difficile
+? Ton ventre fait un bruit de machine à laver. Tu ne tiens pas debout.
+- Rester au lit et boire de l'eau | t-2 e+8 m-4 | Une demi-journée avec le plafond. Ça va mieux.
+- Faire comme si de rien n'était | e-26 m-5 | Tu as fait semblant toute la journée. Personne n'y a cru.
+
+# brulure | - | une poids:14 jour>=6
+T Aïe ! La poêle !
+? Ta main a touché le bord brûlant. C'est rouge, petit, et ça pique fort. L'eau bout toujours.
+- Eau du robinet deux minutes, puis finir le plat | e-4 s:brulure_mal@1 c:cuisine+1 | Le plat est réussi. Ta main, moins.
+- Eau fraîche pendant 20 minutes | t-1 n:brulure m-2 | C'est long, 20 minutes. Le repas est froid, ta main aussi : tant mieux.
+- Glaçons tout de suite | s:brulure_mal@1 m+1 | Ça soulage… puis ça pique autrement.
+
+# brulure_mal | rosa | suivi
+T Rosa regarde ta main
+? « Deux minutes ? Des glaçons ? Mon petit cœur, non. »
+- L'écouter jusqu'au bout | n:brulure lien:rosa+5 e-5 c:soin+3 | « De l'eau fraîche, vingt minutes, et rien de gras. » Tu ne l'oublieras plus.
+- Aller à la pharmacie | a-8 n:brulure | On te répète la même chose, avec un pansement.
+
+# mot_de_passe | - | une poids:16 jour>=8
+T Ton mot de passe a fuité
+? Un jeu en ligne s'est fait voler ses données. Tu utilises le même mot de passe… partout.
+- Tout changer ce soir | t-1 n:motdepasse c:technique+4 | Onze comptes. Tu en avais oublié sept.
+- Changer seulement celui du jeu | s:compte_vole/rien_passe@5 m+1 | Une minute. Fait.
+- Changer l'e-mail et la banque d'abord | e-5 n:motdepasse s:rien_passe@5 | Les deux portes qui ouvrent toutes les autres.
+
+# rien_passe | - | suivi
+T Cinq jours plus tard
+? Une alerte : quelqu'un a essayé d'entrer dans un de tes vieux comptes. Raté.
+- Installer un gestionnaire de mots de passe | n:motdepasse c:technique+3 e-3 | Un seul long mot de passe à retenir. Une phrase, en fait.
+- Supprimer ce vieux compte | m+3 | Tu avais 11 ans. Ton pseudo aussi.
+
+# compte_vole | noam | suivi
+T « Pourquoi tu me demandes 50 pièces ? »
+? Noam a reçu un message de ta part. Ce n'était pas toi. Quinze autres amis l'ont reçu aussi.
+- Prévenir tout le monde | t-1 p+4 n:motdepasse m-3 | Certains rient. Rosa allait payer.
+- Récupérer le compte d'abord | t-1 c:technique+4 p-6 n:motdepasse | Tu reprends la main. Entre-temps, un cousin a payé.
+
+# capture_lina | lina | une poids:15 jour>=10
+T Une capture d'écran sur Lina
+? On y lit un message horrible, signé Lina. Le groupe de l'immeuble s'enflamme.
+- Demander à Lina en privé | lien:lina+10 p+3 m-2 | « Je n'ai jamais écrit ça. » Sa voix tremble.
+- Chercher d'où vient l'image | t-1 n:source c:technique+3 lien:lina+4 | La police d'écriture n'est pas la bonne. L'image est fausse.
+- Ne pas t'en mêler | e+5 lien:lina-6 | Le groupe se calme. Lina, elle, a vu qui n'a rien dit.
+
+# voix_rosa | rosa | une poids:16 jour>=12
+T Rosa t'appelle en pleurant
+? « J'ai eu un accident, envoie-moi 60 pièces, vite ! » C'est sa voix. Le numéro est inconnu.
+- Envoyer l'argent, c'est Rosa ! | dette+60 s:rosa_surprise@1 | Envoyé. Elle a raccroché sans dire au revoir.
+- Raccrocher et la rappeler sur son numéro | n:voix m-3 lien:rosa+5 | Elle répond, la bouche pleine. Elle n'a jamais eu d'accident.
+- Poser une question que Rosa seule connaît | n:voix c:relation+2 | « Le nom de mon premier chat ? » Silence. Puis plus rien.
+
+# rosa_surprise | rosa | suivi
+T « Quel accident ? »
+? Rosa va très bien. Quelqu'un a copié sa voix à partir d'une vidéo.
+- Prévenir la banque et la police | t-1 dette-20 n:voix | Une petite partie est récupérée. L'histoire servira à d'autres.
+- Inventer un mot secret en famille | n:voix lien:rosa+8 m+3 | Le mot est « aubergine ». Ne le répète pas.
+
+# anniversaire_rosa | rosa | poids:12 jour>=14 attente:120
+T L'anniversaire de Rosa
+? Elle dit qu'elle ne veut rien. Elle dit ça tous les ans.
+- Un beau foulard | a-28 lien:rosa+12 p+4 | « Il ne fallait pas ! » Elle le garde toute la soirée.
+- Cuisiner avec elle | t-1 a-8 lien:rosa+14 c:cuisine+5 p+4 | Elle te donne enfin la vraie recette.
+- Un message vocal chanté | lien:rosa+4 m+2 | Faux du début à la fin. Elle l'écoute quatre fois.
+
+# week_end | noam | poids:14 mois>=2
+T Week-end à la mer ?
+? Noam a une place dans la voiture. Départ dans une heure.
+- Partir | a-45 e-10 m+20 p+8 lien:noam+8 | Du sable partout, même dans le dentifrice.
+- Dire non, mais inviter à dîner mardi | a-12 lien:noam+5 c:cuisine+2 n:dire_non | Il raconte la mer pendant tout le repas.
+- Rester au calme | e+10 m-2 lien:noam-2 | Le silence. Le vrai. C'est bon aussi.
+
+# linge | - | poids:13 jour>=5 !objet:machine_laver
+T Plus rien de propre
+? Il reste un t-shirt « Vacances 2019 » et une chaussette.
+- Aller à la laverie | a-7 t-1 n:lessive | Une heure à regarder tourner. Presque une méditation.
+- Tout laver dans l'évier | e-13 n:lessive | Tes bras ont compris l'histoire des machines.
+- Mettre le t-shirt « Vacances 2019 » | m-5 p-2 | Trois personnes te demandent où c'était.
+
+# linge_rose | - | une poids:8 objet:machine_laver
+T Tout est devenu rose
+? Une chaussette rouge s'était cachée dans le blanc.
+- Assumer le rose | m+6 n:lessive | Ta nouvelle signature.
+- Racheter l'essentiel | a-24 m+5 p+4 n:lessive | Blanc. Pour l'instant.
+
+# vente_flash | inconnu | poids:14 mois>=2
+T −60 %, encore 12 minutes !
+? L'enceinte que tu veux : « 90 » barré, 36 pièces. Un compte à rebours clignote.
+- Acheter vite | a-36 o:enceinte m+7 | Elle est bien. Demain, le même compte à rebours recommence.
+- Comparer ailleurs | t-1 n:prix h:50:prix_vrai:prix_faux | Trois sites, deux avis, un café.
+- Fermer la page | m-2 c:gestion+2 | Dix minutes plus tard, tu n'y penses plus. Presque.
+
+# prix_vrai | - | suivi
+T C'était un bon prix
+? Ailleurs, elle coûte 55. La vente flash est finie, mais un magasin la fait à 40.
+- La prendre à 40 | a-40 o:enceinte m+6 | Quatre pièces de plus, et zéro regret.
+- Attendre encore | c:gestion+3 | Elle sera encore là le mois prochain.
+
+# prix_faux | - | suivi
+T Le prix barré était inventé
+? Partout ailleurs, elle coûte 34. Elle n'a jamais coûté 90.
+- La prendre moins cher | a-34 o:enceinte m+6 n:prix | Tu lis les étiquettes autrement maintenant.
+- Garder ton argent | c:gestion+3 m+2 n:prix | Ta curiosité t'a rapporté 34 pièces.
+
+# essai_gratuit | - | une poids:16 jour>=6 !contrat:stream
+T Un mois gratuit
+? Toutes les séries. Il faut juste donner ta carte. « Annulable à tout moment. »
+- Essayer et mettre un rappel | m+6 n:essai s:essai_rappel@6 | Tu notes : annuler ça avant la fin.
+- Essayer, on verra bien | m+7 k:stream:1 s:essai_fin@14 | Trois épisodes. Bon, sept.
+- Dire non | m-1 e+3 | Tu dors tôt. Le générique te manque un peu.
+
+# essai_rappel | - | suivi
+T Ton rappel sonne
+? « ANNULER LES SÉRIES ! » dit ton téléphone. La saison 2 sort vendredi.
+- Annuler | n:essai c:gestion+3 | Six écrans demandent si tu pars vraiment. Oui.
+- Garder, tu l'utilises vraiment | k:stream m+5 | Une dépense choisie n'est pas une dépense oubliée.
+
+# essai_fin | - | suivi contrat:stream
+T Tiens, 8 pièces en moins
+? L'essai est fini, et l'abonnement a commencé tout seul. Tu n'as rien regardé cette semaine.
+- Arrêter l'abonnement | xk:stream n:essai c:gestion+2 | Bouton gris, tout en bas, en tout petit. Trouvé.
+- Garder et regarder plus | m+5 e-5 n:essai | Il faut bien rentabiliser. Dit tout le monde.
+
+# coussin | - | une poids:30 mois>=2 argent>=140
+T Un peu de côté ?
+? La banque propose un compte séparé. L'argent y dort, mais tu peux le réveiller.
+- Mettre 60 pièces de côté | a-60 ep+60 n:coussin | Tu te sens un peu plus solide. C'est ça, l'idée.
+- Te faire plaisir à la place | a-25 m+10 | Un très, très bon repas.
+- Tout garder sous la main | m+1 | De quoi tout faire. Même tout dépenser.
+
+# panne_frigo | - | une poids:20 mois>=3 objet:frigo_vieux
+T Le vieux frigo tousse
+? Puis il se tait. Dedans, la glace devient de la soupe.
+- {epargne>=38} Utiliser ton coussin | ep-38 m+4 n:coussin | Réparé dans la journée. Ce n'est même pas un drame.
+- Payer la réparation | a-38 n:veille | Il repart en grognant. Il consomme toujours autant.
+- Vivre sans pendant quelques jours | e-12 m-7 c:technique+3 n:veille | Des conserves, et un tuto de quarante minutes. Il remarche !
+
+# dent | - | une poids:13 mois>=3
+T Une dent qui lance
+? Ça fait mal quand tu bois froid. Et chaud. Et quand tu respires.
+- Voir un dentiste maintenant | a-48 t-1 m+2 c:soin+1 | Une petite carie. Dix minutes, et c'est fini.
+- Attendre la prochaine paie | m-6 s:dent_pire@9 | Tu manges à gauche. Uniquement à gauche.
+- {epargne>=48} Payer avec ton coussin | ep-48 t-1 m+4 n:coussin | C'est exactement à ça qu'il sert.
+
+# dent_pire | - | suivi
+T La dent a gagné
+? Plus moyen de dormir. Le soin coûte maintenant 95 pièces.
+- Payer en plusieurs fois | dette+95 t-1 e-8 | Tu souris à moitié, à cause de l'anesthésie.
+- Chercher un centre de soins pas cher | t-2 a-35 n:parler e-10 | Deux heures d'attente, et des gens très gentils.
+
+# assurance | adler | une poids:25 mois>=2 !contrat:assurance
+T Et ton assurance ?
+? « Si l'eau passe chez la voisine, qui paie ? » demande M. Adler. Dans certains pays, tout locataire doit en avoir une.
+- Prendre une assurance à 6 par mois | k:assurance n:assurance | Tu signes après avoir lu la page des exceptions.
+- Tenter ta chance | d:sans_assurance m+1 | Six pièces de gagnées chaque mois. Pour l'instant.
+
+# degat_eaux | lina | une poids:22 mois>=4
+T Il pleut dans ta cuisine
+? Un tuyau a lâché au-dessus. Le mur et ton sol ont bu.
+- {contrat:assurance} Appeler l'assurance | t-1 a+20 n:assurance | Photos, formulaire, attente… puis ils paient presque tout.
+- Faire réparer à tes frais | a-65 n:assurance | C'est sec. Ton compte aussi.
+- Éponger et sécher pendant des heures | t-1 e-16 m-6 lien:lina+6 n:assurance | Lina descend avec trois serviettes et un gâteau.
+
+# fiche_paie | - | une poids:35 job anciennete>=5
+T Ta fiche de paie
+? Des lignes, des chiffres, des mots bizarres. Le total en bas te paraît petit.
+- Tout lire, ligne par ligne | t-1 n:fiche_paie c:gestion+4 h:60:paie_erreur:paie_ok | Brut, retenues, net. Ça commence à avoir un sens.
+- Ranger la feuille dans un tiroir | m+1 | Avec les piles et les élastiques.
+- Demander à Rosa | lien:rosa+5 n:fiche_paie | « Regarde le brut, puis le net. » Elle aurait dû être prof.
+
+# paie_erreur | - | suivi
+T Il manque une journée
+? Tu as travaillé cinq jours. La feuille en compte quatre.
+- Écrire un message clair, avec les dates | a+62 n:ecrit c:relation+3 | « Merci de l'avoir vu, c'est corrigé. »
+- En parler vite fait entre deux portes | c:relation+1 s:paie_oubli/paie_corrigee@7 | « Ah oui ? Je regarde ça. »
+
+# paie_oubli | - | suivi
+T Personne n'a regardé ça
+? Une semaine plus tard, toujours rien.
+- Envoyer un message écrit | a+62 t-1 n:ecrit | Cette fois, il y a une trace. Et une réponse.
+- Laisser tomber | m-4 e+4 | Une journée offerte. Sans ruban.
+
+# paie_corrigee | - | suivi
+T C'est corrigé
+? La journée oubliée arrive sur ton compte.
+- Parfait | a+62 m+4 | Tu gardes quand même tes fiches, maintenant.
+
+# paie_ok | - | suivi
+T Le compte est bon
+? Tout est juste. Et tu sais maintenant lire cette feuille.
+- La ranger dans un vrai dossier | c:gestion+3 | Tu écris « Paie » dessus. Quelle classe.
+- L'expliquer à Noam | lien:noam+5 c:relation+2 | « Le net, c'est ce que tu touches. » Il prend une photo de la sienne.
+
+# heures_sup | - | poids:16 job
+T « Tu peux rester ce soir ? »
+? Il manque quelqu'un. Tu avais prévu de voir Noam.
+- Rester | a+34 e-16 perf+1 lien:noam-3 | Les heures en plus sont payées en plus. Tu as vérifié.
+- Dire non, simplement | perf-1 m+5 lien:noam+4 n:droits | La Terre tourne encore.
+- {comp:relation>=2} Rester une heure, contre un vendredi libre | a+12 e-6 m+6 n:dire_non | Marché conclu. Par message, pour garder une trace.
+
+# trop_plein | - | poids:20 energie<28 jour>=6
+T Tout s'accumule
+? La vaisselle, les messages, la fatigue. Tu regardes le mur depuis dix minutes.
+- Tout poser et dormir | nuit e+14 n:sommeil | Le mur sera encore là demain.
+- Demander un coup de main à Noam | lien:noam+6 p+4 m+7 n:parler | Il fait la vaisselle très mal. C'est parfait.
+- Serrer les dents et finir | e-9 m-4 c:gestion+4 | Tout est fait. Toi aussi.
+
+# coup_blues | - | suivi
+T Les jours gris
+? Depuis un moment, plus rien ne te fait envie.
+- Appeler Rosa et tout dire | lien:rosa+10 m+18 p+6 n:parler | Elle écoute. Elle ne répare rien, et ça aide quand même.
+- Parler à un professionnel | t-1 m+24 n:parler | C'est bizarre au début. Puis ça fait de la place.
+- Sortir marcher, même dix minutes | t-1 m+13 e+4 n:bouger | Dix minutes sont devenues quarante.
+
+# conseil_budget | lina | suivi
+T Ton compte est dans le rouge
+? Lina voit ta tête dans l'escalier. « Je connais. On regarde ça ensemble ? »
+- Aller à l'association d'aide au budget | t-1 a+55 n:budget c:gestion+6 | Une dame, un tableau, une aide d'urgence. Tu respires.
+- Demander à Rosa | a+70 lien:rosa-6 n:budget | « Je te fais confiance. » Tu vas lui rendre, c'est sûr.
+- Prendre un petit boulot ce week-end | a+60 e-24 n:budget | Tu portes des cartons. Tes bras s'en souviennent.
+
+# refuge | - | poids:11 jour>=7
+T Le refuge cherche des bras
+? Trente chiens, quatre bénévoles, un samedi.
+- Y aller | t-1 e-9 m+8 c:soin+7 p+3 | Un vieux chien s'endort sur ton pied. Tu ne bouges plus.
+- Donner 10 pièces | a-10 m+4 | Ça paie les croquettes de la semaine.
+- Pas cette fois | e+3 | Tu gardes l'adresse.
+
+# chat_palier | - | une poids:16 mois>=2 !objet:chat
+T Un chat sur ton palier
+? Il te regarde comme si tu étais en retard.
+- L'adopter | a-22 o:chat k:croquettes m+12 c:soin+4 | Il choisit ton oreiller. Ce n'est pas une question.
+- Chercher sa famille | t-1 p+6 m+4 lien:lina+4 | Il s'appelle Biscuit. Une petite fille pleure de joie.
+- Lui donner du thon, et c'est tout | a-2 m+4 | Il repart sans dire merci.
+
+# cour_immeuble | lina | une poids:14 mois>=3
+T Que faire de la cour ?
+? Réunion des habitants : un potager, un parking à vélos, ou des bancs ? Chacun a une voix.
+- Aller voter | t-1 p+8 lien:lina+5 | Les bancs gagnent d'une voix. La tienne.
+- {comp:creation>=2} Présenter un dessin du projet | t-1 p+12 c:creation+5 lien:lina+8 m+6 | Ils gardent ton idée : des bancs entourés de tomates.
+- Laisser les autres décider | e+4 | Ils ont choisi sans toi. C'est le principe.
+
+# demenagement | noam | une poids:14 mois>=3
+T Noam déménage
+? Cinquième étage. Pas d'ascenseur. Un piano.
+- Porter avec lui | t-1 e-20 lien:noam+14 p+5 | Le piano est en haut. Ton dos est resté au troisième.
+- Offrir les pizzas | a-18 lien:noam+7 | Sans toi, ils mangeaient des biscottes.
+- Tu as vraiment trop à faire | lien:noam-5 e+3 n:dire_non | Il envoie une photo du piano, coincé.
+
+# scene_ouverte | noam | une poids:40 reve:musique comp:creation>=2
+T Une place ce soir, au café
+? Quelqu'un a annulé. Dix minutes de scène, dans deux heures.
+- Y aller | e-12 m+14 c:creation+8 p+5 | Une note ratée, deux sauvées, une salle qui tape des mains.
+- Préparer la prochaine fois | t-1 c:creation+6 | Tu répètes jusqu'à ce que Lina tape au plafond. En rythme.
+- Filmer et poster depuis chez toi | c:creation+4 m+5 n:image | Quarante vues. Dont Rosa, onze fois.
+
+# billet | - | une poids:40 reve:voyage mois>=3
+T Un billet à moitié prix
+? Non échangeable, non remboursable. Départ dans deux mois. Peut-être.
+- Le prendre | a-55 m+12 d:billet s:billet_depart@14 | C'est réel maintenant. Ton cœur va vite.
+- Prendre l'option annulable, plus chère | a-80 m+9 s:billet_annulable@14 | Tu paies pour pouvoir changer d'avis.
+- Attendre d'avoir de vraies dates | c:gestion+4 | Le prix remonte. Ton compte, lui, n'a pas bougé.
+
+# billet_annulable | - | suivi
+T Toujours envie de partir ?
+? C'est le dernier jour pour changer d'avis. Ton sac attend devant la porte.
+- Partir, et tout improviser | e-14 m+18 c:relation+7 | Tu as dormi chez des gens adorables et mangé un truc violet.
+- Annuler et récupérer ton argent | a+80 m-4 c:gestion+2 | Trois clics, et tout revient. L'option sert à ça.
+
+# billet_depart | - | suivi
+T Le petit voyage
+? Trois jours, un sac, une ville inconnue.
+- Tout improviser | e-14 m+18 c:relation+7 | Tu as dormi chez des gens adorables et mangé un truc violet.
+- Suivre ton plan | e-8 m+12 c:gestion+7 | Tu as tout vu. Même le musée de la brosse.
+
+# refuge_veto | - | une poids:40 reve:veto comp:soin>=2
+T Un chaton à nourrir la nuit
+? Le refuge cherche quelqu'un pour trois nuits. Un biberon toutes les trois heures.
+- Dire oui | e-26 c:soin+12 m+9 | Trois nuits hachées. Il ronronne comme un moteur.
+- Partager les nuits avec Lina | e-14 c:soin+7 lien:lina+9 m+6 n:dire_non | Elle l'appelle Moustache. Toi, Docteur.
+- Pas cette semaine | e+3 m-3 | Quelqu'un d'autre a dit oui. Tu penses à lui.
+
+# buffet | lina | une poids:40 reve:resto comp:cuisine>=2
+T Un repas pour douze
+? Lina fête son diplôme. « Tu cuisines ? Je paie les courses. Et toi, tu veux combien ? »
+- Demander un vrai prix | a+45 e-16 c:cuisine+6 c:gestion+4 | Dire ton prix à voix haute, c'était le plus dur.
+- Le faire en cadeau | e-16 c:cuisine+7 lien:lina+14 p+6 | Dix personnes te demandent ta carte. Tu n'as pas de carte.
+- Refuser, c'est trop gros | m-3 n:dire_non | Ils commandent. Ce n'est pas aussi bon.
+
+# silence | noam | poids:24 proches<38 jour>=9
+T « Tu es encore en vie ? »
+? Noam n'a pas eu de réponse depuis longtemps.
+- L'appeler tout de suite | t-1 p+12 lien:noam+10 m+6 | Une heure au téléphone. Vous n'avez rien dit d'important. C'était important.
+- Dire que c'est une période chargée | p+5 lien:noam+3 n:dire_non | « Ok. Tu me dis quand ça va mieux ? »
+- Répondre plus tard | p-4 e+6 | Plus tard devient très tard.
+
+# photo_genante | noam | une poids:14 jour>=9
+T Cette photo de toi
+? La bouche ouverte, un beignet dans la main. Noam l'a postée. 214 cœurs.
+- En rire et la partager | m+6 p+4 | Tu es officiellement la personne au beignet.
+- Lui demander de la retirer | lien:noam+1 c:relation+4 n:image | « Oh, pardon. » Elle disparaît en deux minutes. Enfin, de chez lui.
+- Poster une photo de lui, en pire | m+4 lien:noam-4 n:image | La guerre des beignets est déclarée.
+
+# credit_minute | inconnu | poids:16 argent<45 mois>=2
+T « 80 pièces en 5 minutes ! »
+? Pas de papiers, pas de questions. En bas, en gris clair : 120 à rendre.
+- Accepter | a+80 dette+120 n:credit | L'argent est là. Les 120 aussi, mais plus tard.
+- Vendre des vieilles affaires | t-1 a+26 n:occasion | Ton ancien skate fait un heureux.
+- Serrer le budget ce mois-ci | m-5 n:budget c:gestion+3 | Pâtes. Riz. Pâtes. Une olive, dimanche.
+
+# cours_du_soir | - | poids:13 mois>=2
+T Un cours près de chez toi
+? Un atelier de quatre soirs. Le prof a l'air passionnant, et un peu fou.
+- Cours de réparation | a-30 t-1 c:technique+14 | Tu as démonté un grille-pain. Et tu l'as remonté.
+- Cours de prise de parole | a-30 t-1 c:relation+14 | Tu as parlé trois minutes d'une cuillère. Ils ont applaudi.
+- Emprunter le livre à la bibliothèque | t-1 c:gestion+6 | Gratuit. Il faut juste l'ouvrir.
+
+# facture_electricite | - | une poids:18 mois>=2
+T Une facture bien salée
+? L'électricité a augmenté. Quelque chose consomme, mais quoi ?
+- Faire la chasse aux appareils | t-1 a+12 n:veille c:technique+4 | Coupable : le vieux frigo. Complice : le chauffage derrière le rideau.
+- Mettre un pull | m-2 a+6 n:veille | C'est le pull de Rosa. Il a des sapins.
+- Payer et oublier | a-12 | Oublié. Jusqu'au mois prochain.
+
+# malaise_rue | inconnu | une poids:12 jour>=15
+T Quelqu'un tombe dans la rue
+? Un homme est assis par terre, très pâle. Les gens ralentissent, puis repartent.
+- Appeler les secours tout de suite | t-1 n:secours c:soin+5 m+4 | Une voix calme te guide, question par question. Ils arrivent.
+- Lui parler d'abord, puis appeler | t-1 n:secours c:soin+6 c:relation+2 | Il répond : il n'a rien mangé. Tu appelles quand même, on te dit quoi faire.
+- Chercher quelqu'un qui s'y connaît | n:secours p+3 c:soin+2 | Une pharmacienne arrive. « Bien. Maintenant, appelle les secours. »
+
+# porte_ouverte | - | poids:10 mois>=4 job
+T Un message inattendu
+? Une autre entreprise a vu ton profil. « On peut discuter ? »
+- Y aller par curiosité | t-1 c:relation+6 m+5 | Rien de concret. Mais tu sais mieux ce que tu vaux.
+- En parler à ton équipe | a+20 e-6 m-2 | « On tient à toi. » Une petite prime tombe.
+- Dire merci, pas maintenant | m+3 n:dire_non | Tu es bien ici. C'est une réponse.
+
+# tirelire | - | poids:12 epargne>=40 mois>=6
+T Ton coussin a grandi
+? Tu avais oublié ce compte. Il y a un peu plus que prévu.
+- Le laisser dormir | ep+3 m+4 n:coussin | Savoir qu'il est là, c'est déjà quelque chose.
+- En prendre une partie pour toi | a+30 ep-27 m+7 | Il reste assez pour un frigo. Peut-être.

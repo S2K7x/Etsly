@@ -1,0 +1,25 @@
+# Journal (le plus récent en bas)
+
+## 2027-01-01 — Première bêta jouable (0.1.0)
+- Fait : pièce, décoration, 41 objets, 5 métiers, 4 rêves, 3 villes, 100 fiches, sauvegarde, sons, français, anglais, hébreu.
+- Trouvé par le robot : un événement sans choix gratuit ; trop d'argent trop vite. Corrigés.
+- Trouvé par les tests : un fichier de test cassé passait inaperçu. La vérification le bloque maintenant.
+- Non fait : essai sur un vrai téléphone, Android, tests avec des joueurs.
+
+## 2027-01-01 — Relecture par un second agent, puis corrections
+- Aucun blocage trouvé, mais 20 remarques. Corrigé : salaire perdu en changeant de travail ; impossible de manger sans argent ; choix prudents réservés aux riches ; mois « gratuit » facturé ; coussin impossible à reprendre ; billet annulable qu'on ne pouvait pas annuler ; 13 choix perdants partout ; sauvegarde fragile si l'appareil est plein.
+- Ajouté : 10 tests, un robot qui tape au hasard, le mois où le rêve est réalisé (médiane 16 sur 24 pour un joueur réfléchi).
+- Reste : relecture des textes hébreux par une personne dont c'est la langue.
+
+## 2027-01-01 — Le jeu tourne sur Android et iPhone (émulateur et simulateur)
+- Android : APK fabriqué, joué, 7 000 gestes au hasard sans plantage, partie gardée après coupure et mise à jour. Une seule autorisation : la vibration.
+- iPhone : partie complète jouée au simulateur en français et en hébreu, partie gardée après coupure.
+- Trouvé seulement en lançant l'app : écran rose sur iPhone (économie de batterie ajoutée le jour même) ; bouton « retour » d'Android qui fermait le jeu, puis reculait de deux écrans. Corrigés, avec tests.
+- Sons mesurés : aucun saturé, mais musique trop faible (crête -28 dB). Musique remontée de 7 dB, effets de 3 dB. À confirmer à l'oreille.
+- Reste : vrais téléphones, son à l'oreille, fluidité, joueurs.
+
+## 2027-01-01 — Le jeu devient Etsly
+- Nom changé dans le jeu, l'identifiant d'app (`app.etsly.beta`) et les fichiers produits.
+- Nouvelle direction de Shai : aider la personne dans sa vraie vie. Recherche faite, proposition dans `VISION.md`, rien n'est codé.
+- Ajouté : roadmap unique, skills, protections, vérification sur GitHub, routine de nuit.
+- Limite : Reddit refuse l'accès à Claude ; les avis viennent d'autres sources.

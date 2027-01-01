@@ -1,0 +1,207 @@
+// Situations de travail. perf = ce que l'équipe pense de ton travail.
+
+# cu_sel | - | metier:cuisine
+T La soupe est trop salée
+? Douze bols à servir dans dix minutes. La cheffe ne l'a pas encore goûtée.
+- Allonger avec de l'eau et des pommes de terre | c:cuisine+4 e-4 | Moins salée, un peu plus fade. Douze bols reviennent vides.
+- Prévenir la cheffe | perf+1 c:relation+2 m-2 | Elle râle, puis te montre comment rattraper ça.
+- Servir vite avec beaucoup de crème | h:50:cu_retour:cu_ouf | La crème cache bien des choses.
+
+# cu_retour | - | suivi
+T Table 4 renvoie son bol
+? « On dirait la mer. »
+- T'excuser et offrir un dessert | perf-1 c:relation+5 | Ils repartent contents. La cheffe a tout vu.
+- Dire que c'est la recette | perf-2 m+2 | La cheffe goûte. Silence.
+
+# cu_ouf | - | suivi
+T Personne n'a rien dit
+? Un client demande même la recette.
+- Noter l'idée de la crème | c:cuisine+5 | Certaines erreurs ont bon goût.
+- Goûter plus tôt la prochaine fois | c:cuisine+3 perf+1 | Une cuillère, avant chaque service.
+
+# cu_allergie | - | metier:cuisine
+T « Il y a des noix ? »
+? Une cliente est allergique. Toi, tu crois que non. Tu n'en as pas la certitude.
+- Arrêter et vérifier l'étiquette | perf+1 c:cuisine+3 e-5 | Traces de noix. Tu viens de lui éviter l'hôpital.
+- Choisir un autre plat avec elle, étiquettes en main | c:relation+4 e-7 m+2 | Vous lisez tout, ligne par ligne. Elle revient la semaine suivante.
+- Demander à toute la cuisine en criant | c:relation+2 m+2 e-3 | Trois non, un oui. Le oui avait raison.
+
+# cu_rush | - | metier:cuisine
+T Vingt commandes d'un coup
+? Un car de touristes vient d'entrer.
+- Tout faire dans l'ordre d'arrivée | c:cuisine+4 e-9 perf+1 | Les derniers attendent longtemps, mais tout est juste.
+- Grouper les plats identiques | c:gestion+4 e-5 c:cuisine+2 | Huit omelettes d'un coup. Une seule casse.
+- Proposer un menu unique | c:relation+4 e-4 h:60:cu_ouf:cu_retour | « Le plat du car ! » Il fallait oser.
+
+# cu_reste | - | metier:cuisine
+T Dix parts en trop
+? Le service est fini. La règle dit de jeter.
+- Proposer un don à une association | c:relation+4 perf+1 p+3 | La cheffe appelle. Désormais, c'est chaque soir.
+- Ramener une part, avec l'accord de la cheffe | e+6 m+4 a+6 | Elle te la met dans une boîte. « Mange. »
+- Suivre la règle | c:gestion+2 | C'est propre, c'est vite fait, et c'est dommage.
+
+# bo_cadeau | - | metier:boutique
+T « C'est pour mon fils, 15 ans »
+? Le client a un petit budget et aucune idée. Le jeu cher te rapporte une prime.
+- Poser des questions sur son fils | c:relation+5 perf+1 | Il dessine. Un carnet et trois feutres : gagné.
+- Proposer le jeu cher | a+12 h:50:bo_echange:bo_merci | Il hésite, puis paie.
+- Le laisser regarder tranquillement | e+2 c:relation+1 | Il repart avec une carte, et un sourire poli.
+
+# bo_echange | - | suivi
+T Il revient, le jeu à la main
+? « Mon fils l'avait déjà. »
+- L'échanger avec le sourire | c:relation+4 perf+1 e-3 | Il repart avec le carnet. Il reviendra.
+- Rappeler la règle : pas de retour | perf-1 c:gestion+2 | C'est écrit. Il ne reviendra pas.
+
+# bo_merci | - | suivi
+T « Il a adoré ! »
+? Le père repasse exprès pour te le dire.
+- Lui demander le prénom de son fils | c:relation+5 m+5 | Yoni. Tu t'en souviendras en décembre.
+- Lui montrer la suite du jeu | a+8 c:relation+2 | Elle sort jeudi. Il l'a déjà réservée.
+
+# bo_caisse | - | metier:boutique
+T Il manque 8 pièces en caisse
+? Tu as compté trois fois. Tu as peut-être mal rendu la monnaie.
+- Le dire tout de suite | perf+1 c:gestion+3 m-2 | « Ça arrive. Merci de l'avoir dit. » On retrouve l'erreur ensemble.
+- Compléter de ta poche | a-8 e+4 m-3 | La caisse est juste. Toi, tu gardes le doute.
+- Recompter encore une fois | e-5 c:gestion+5 | Un billet collé à un autre ! Huit pièces pile.
+
+# bo_vol | - | metier:boutique
+T Une main dans un sac
+? Un jeune glisse une casquette dans son sac. Il tremble.
+- Lui dire : « Je peux te l'encaisser ? » | c:relation+5 m+2 | Il repose la casquette. Personne n'a rien vu, sauf lui et toi.
+- Appeler la responsable | perf+1 c:gestion+2 | C'est la consigne. Elle gère, calmement.
+- Ne rien dire | e+6 perf-1 | Le soir, l'inventaire le dit pour toi.
+
+# bo_vitrine | - | metier:boutique
+T La vitrine est à toi
+? « Fais ce que tu veux, mais que les gens s'arrêtent. »
+- Une scène drôle avec des cartons | c:creation+6 m+6 e-5 | Un chien en carton en skate. Les gens prennent des photos.
+- Les produits qui partent le mieux | c:gestion+4 perf+1 | Moins de photos. Plus de ventes.
+- Demander l'avis des passants | c:relation+5 e-4 | « Plus de couleur ! » disent huit personnes sur dix.
+
+# ve_frein | - | metier:velo
+T « Juste les freins, vite ! »
+? Le client est pressé. Toi, tu vois aussi une roue fendue.
+- Montrer la roue et expliquer | c:relation+4 perf+1 c:technique+2 | Il pâlit. Il prendra le bus aujourd'hui.
+- Faire seulement les freins | a+6 s:ve_retour/ve_rien@3 e-3 | C'est ce qu'il a demandé.
+- Prêter un vélo et garder le sien | c:relation+5 e-5 perf+1 | Il revient avec des croissants.
+
+# ve_retour | - | suivi job:velo
+T Le vélo est revenu. À pied.
+? La roue a cassé. Il n'a rien, mais il n'est pas content.
+- Reconnaître que tu l'avais vue | c:relation+4 perf-1 m-3 | C'est dur à dire. Ton chef te respecte pour ça.
+- Offrir la réparation | a-14 perf+1 c:technique+3 | Une roue neuve, et un client qui reste.
+
+# ve_rien | - | suivi job:velo
+T La roue a tenu
+? Il repasse, tout sourire. La fente est toujours là.
+- Lui en parler, cette fois | c:relation+3 perf+1 | « Ah, merci. Changez-la ! »
+- Changer la roue sans un mot | c:technique+4 a-6 | Il ne saura jamais. Toi, si.
+
+# ve_bruit | - | metier:velo
+T Un bruit mystérieux
+? Clic. Clic. Seulement dans les montées, dit la cliente.
+- Aller rouler avec le vélo | c:technique+5 e-7 | C'est la pédale, pas la chaîne. Il fallait monter la côte.
+- Tout démonter, pièce par pièce | c:technique+7 e-12 perf-1 | Trouvé ! Trois heures pour une vis.
+- Lui demander de te montrer | c:relation+4 c:technique+3 | Elle pédale, tu écoutes. Deux minutes.
+
+# ve_neuf | - | metier:velo
+T Réparer ou remplacer ?
+? Réparer ce vieux vélo coûte 60. Un neuf, 90. Le client te demande ton avis.
+- Réparer | c:technique+6 e-6 | Il l'a depuis ses 12 ans. Il a les larmes aux yeux.
+- Conseiller le neuf | a+10 c:relation+2 | Plus léger, garanti deux ans. L'ancien part au recyclage.
+- Lui donner les deux calculs | c:gestion+5 perf+1 | Il réfléchit. C'est son vélo, c'est son choix.
+
+# ve_apprenti | - | metier:velo
+T Une stagiaire te regarde
+? Ton chef est parti. Elle a 15 ans et mille questions.
+- Lui laisser l'outil, et l'aider | c:relation+6 e-6 perf+1 | Première crevaison réparée. Elle a du noir jusqu'aux sourcils.
+- Lui montrer comment tu fais | c:technique+3 c:relation+3 | Expliquer, c'est apprendre une deuxième fois.
+- Finir d'abord ton travail | c:technique+4 e-3 | Elle range l'atelier. Il n'a jamais été aussi propre.
+
+# an_peur | - | metier:animaux
+T Un chien terrifié
+? Il tremble sous la table. Le rendez-vous suivant attend déjà.
+- T'asseoir par terre et attendre | c:soin+6 e-4 | Six minutes. Puis un museau froid contre ta main.
+- Demander à sa maîtresse de l'appeler | c:relation+4 c:soin+3 | Il sort pour elle. Et un peu pour le fromage.
+- Le porter doucement, avec une collègue | c:soin+3 perf+1 e-4 | À deux, sans forcer. L'heure est respectée.
+
+# an_prix | - | metier:animaux
+T « Je ne peux pas payer »
+? Le chat doit être soigné. L'homme serre sa casquette.
+- Chercher une aide ou un paiement en plusieurs fois | c:gestion+5 c:relation+3 perf+1 | Une association paie la moitié. Ça existe, il fallait le savoir.
+- En parler à la vétérinaire | c:relation+4 | Elle trouve un traitement moins cher.
+- Donner 15 pièces de ta poche | a-15 m+6 p+3 | Il pleure. Ton chef te dit : « Pas chaque fois, hein. »
+
+# an_dose | - | metier:animaux
+T Un doute sur la dose
+? L'étiquette dit 5. Ta feuille dit 0,5. La vétérinaire est occupée.
+- L'interrompre | perf+1 c:soin+5 | 0,5 ! « Dérange-moi toujours pour ça. »
+- Attendre qu'elle ait fini | c:soin+4 c:gestion+3 e-2 | Vingt minutes. Mieux vaut tard que dix fois trop.
+- Refaire le calcul avec une collègue | c:soin+4 c:technique+3 | Deux têtes, un même résultat : 0,5. Puis vous faites valider.
+
+# an_adieu | - | metier:animaux
+T Une dernière visite
+? Un vieux chat, une famille, un long silence.
+- Rester avec eux | c:soin+5 c:relation+4 m-5 | Tu ne dis presque rien. Ils t'écriront une carte.
+- Préparer la pièce, puis les laisser | c:soin+4 m-2 | Une lumière douce, une couverture. C'est déjà beaucoup.
+- Demander à une collègue de prendre le relais | n:parler m+1 | Connaître sa limite, c'est aussi du métier.
+
+# cy_clic | - | metier:cyber
+T « J'ai cliqué… »
+? Une employée a ouvert un faux message. Elle parle tout bas.
+- La remercier de l'avoir dit, puis isoler le poste | c:technique+5 c:relation+3 perf+1 e-5 | Parce qu'elle a parlé vite, rien n'est perdu.
+- Couper tout le réseau | c:technique+4 c:gestion+6 perf-1 | L'attaque est stoppée. Le reste de l'entreprise aussi.
+- Chercher d'abord ce que fait le fichier | c:technique+7 h:50:cy_propage:cy_sauve | Tu ouvres le fichier dans une boîte fermée, pour l'observer.
+
+# cy_propage | - | suivi
+T Trois postes de plus
+? Pendant que tu cherchais, il s'est copié.
+- Isoler les trois postes, puis prévenir | c:technique+4 perf-1 n:hameconnage | La prochaine fois : isoler d'abord, comprendre ensuite.
+- Appeler toute l'équipe | c:relation+4 e-8 n:hameconnage | Une nuit, cinq pizzas, zéro donnée perdue.
+
+# cy_sauve | - | suivi
+T Tu as compris le piège
+? Le programme attendait minuit pour chiffrer les dossiers.
+- Écrire une alerte simple pour tous | c:relation+4 perf+1 | Six lignes, zéro mot compliqué. Tout le monde la lit.
+- Partager l'analyse avec d'autres équipes | c:technique+5 p+2 | Un hôpital te remercie. Il allait ouvrir le même message.
+
+# cy_patron | - | metier:cyber
+T Le directeur veut « 1234 »
+? « C'est mon mot de passe depuis dix ans, et je suis pressé. »
+- Lui montrer en combien de temps il tombe | c:relation+4 perf+1 | Moins d'une seconde. Il ne rit plus.
+- Lui installer un gestionnaire | c:technique+4 e-4 n:motdepasse | Plus rien à retenir. Il adore. Il en parle à tout le monde.
+- Accepter pour aujourd'hui | m+1 s:cy_intrus/cy_tenu@3 | « Merci, tu es cool. » Hum.
+
+# cy_intrus | - | suivi job:cyber
+T Quelqu'un est entré
+? Par le compte du directeur. Évidemment.
+- Fermer l'accès et tout expliquer | c:technique+5 perf-1 | Il change de mot de passe. Et de ton.
+- Chercher ce qui a été lu | c:technique+6 e-8 n:motdepasse | Deux dossiers. Il faut prévenir les personnes concernées.
+
+# cy_tenu | - | suivi job:cyber
+T Rien. Pour l'instant.
+? « 1234 » tient toujours. Ça te fait mal dormir.
+- Insister, avec humour | c:relation+5 perf+1 n:motdepasse | Tu lui offres un porte-clés « 12345 ». Il comprend.
+- Poser la règle pour tous | c:gestion+4 n:motdepasse | Douze caractères minimum. Ça grogne deux jours.
+
+# cy_mamie | - | metier:cyber
+T « Mon ordinateur est cassé »
+? Au téléphone, une dame de 82 ans. L'écran est noir.
+- La guider pas à pas | c:relation+6 e-5 | C'était la prise. Vous riez ensemble.
+- Prendre la main à distance | c:technique+3 | Impossible : pas de courant. C'était la prise.
+- Lui proposer un rendez-vous | c:gestion+3 e+2 | Elle t'attend avec du thé. C'était la prise.
+
+# cy_mise_a_jour | - | metier:cyber
+T La mise à jour de 17 h
+? Elle corrige une faille grave. Elle peut aussi tout bloquer. Il est vendredi.
+- La tester sur un seul poste | c:technique+5 perf+1 e-5 | Une imprimante devient folle. Une seule, heureusement.
+- La lancer partout | c:technique+3 h:60:cy_sauve:cy_bloque | Tu croises les doigts. Technique avancée.
+- Attendre lundi, et surveiller | c:gestion+4 e-4 | Tu regardes les journaux tout le week-end. Calme plat.
+
+# cy_bloque | - | suivi
+T Plus rien ne démarre
+? Quarante écrans bleus. Le week-end commence bien.
+- Revenir à la sauvegarde | c:technique+6 perf+1 e-7 | Sans sauvegarde, tu pleurais. Avec, tu soupires.
+- Demander de l'aide à l'équipe | c:relation+4 e-4 perf-1 | « On est tous passés par là. » Ils arrivent.

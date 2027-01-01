@@ -1,0 +1,5 @@
+// id | nom | lien | apparence : peau,coiffure,cheveux,haut,bas,chaussures
+rosa|Rosa|Ta tante|3,4,6,3,2,1
+noam|Noam|Ton pote depuis l'école|2,1,1,1,0,2
+lina|Lina|Ta voisine|4,3,0,5,1,0
+adler|M. Adler|Le propriétaire|1,0,5,6,2,1

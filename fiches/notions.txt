@@ -1,0 +1,31 @@
+// id | nom | détail
+cuisiner|Cuisiner coûte moins cher|Un plat maison donne souvent une deuxième portion. Commander fait gagner du temps, et ce temps a un prix.
+bouger|Marcher, ça compte|Même une courte marche aide à se sentir mieux.
+sommeil|Le sommeil se prépare|À partir de 18 ans, on conseille 7 heures ou plus. Entre 13 et 17 ans, 8 à 10 heures.
+cv|Un CV raconte des preuves|Une activité, un coup de main ou un projet sont des expériences. Un exemple précis vaut mieux qu'un adjectif.
+credit|Le coût total d'un crédit|Regarde le total à rembourser, pas seulement la petite somme de chaque mois.
+occasion|Neuf ou occasion|L'occasion coûte moins cher au départ. Un vieil appareil peut consommer plus.
+engagement|L'engagement|Partir avant la fin d'un contrat peut coûter cher. La durée se lit avant de signer.
+decouvert|Le découvert|Passer sous zéro peut ajouter des frais. Plus on prévient tôt, plus on a de solutions.
+hameconnage|Le faux message|Il te presse et te donne un lien. Passe plutôt par le site ou l'appli que tu connais déjà.
+voix|Une voix peut être copiée|Une voix connue ne prouve plus rien. Raccroche, puis rappelle la personne sur son vrai numéro.
+motdepasse|Un mot de passe par compte|S'il est volé à un endroit, les autres restent fermés. Long vaut mieux que compliqué. Un gestionnaire s'en souvient pour toi.
+source|Remonter à la source|Qui l'a dit en premier ? Quand ? Une capture d'écran se fabrique en une minute.
+image|Ton image t'appartient|On peut demander le retrait d'une photo. Les règles exactes changent selon le pays.
+etat_lieux|L'état des lieux|On note et on photographie le logement à l'entrée. C'est ta preuve à la sortie.
+proprietaire|Qui répare quoi ?|Le locataire entretient. Les grosses réparations sont souvent pour le propriétaire. Ton contrat et ton pays précisent.
+assurance|À quoi sert une assurance|Tu paies un peu souvent, pour ne pas payer énormément un jour. Lis ce qui n'est pas couvert. Dans certains pays, elle est obligatoire quand on loue.
+coussin|Le coussin de sécurité|Un peu d'argent mis de côté transforme une catastrophe en simple contrariété.
+budget|Faire un budget|D'abord ce qui est obligatoire, puis le coussin, puis les envies. Il existe des aides gratuites.
+fiche_paie|Brut et net|Le brut est le salaire avant les retenues. Le net est ce qui arrive sur ton compte. Une erreur se corrige si tu la signales.
+droits|Tes heures ont des règles|Repos, heures en plus, contrat : la loi fixe des limites. Elles changent selon le pays.
+essai|L'essai gratuit|Beaucoup d'essais deviennent payants tout seuls. Mets un rappel deux jours avant la fin.
+prix|Le faux prix barré|Un compte à rebours sert à t'empêcher de comparer. Cherche le prix ailleurs avant.
+dates|Deux dates différentes|« À consommer jusqu'au » parle de sécurité. « De préférence avant » parle de goût. Une bonne odeur ne prouve rien.
+brulure|Une brûlure|Eau fraîche qui coule, 20 minutes, sans glace ni beurre. Si elle est grande, profonde ou au visage : urgences.
+secours|Appeler les secours|Dis où tu es, ce que tu vois, et ne raccroche pas en premier. Apprends le numéro d'urgence de ton pays.
+lessive|Lire l'étiquette|La température et le séchage sont sur l'étiquette du vêtement.
+veille|Ce qui consomme en silence|Un vieux frigo ou un chauffage oublié coûte tous les jours, même quand tu n'y penses pas.
+parler|Parler à quelqu'un|Quand ça dure, un proche, un médecin ou une ligne d'écoute peut aider. Demander n'est pas une faiblesse.
+dire_non|Dire non sans casser|« Je ne peux pas, mais je peux faire ceci » garde le lien et protège ton temps.
+ecrit|Le mettre par écrit|Un message qui résume un accord évite beaucoup de disputes.

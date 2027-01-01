@@ -1,0 +1,42 @@
+// id | nom | rayon | prix | consommation | confort | action
+matelas|Matelas au sol|lit|25|0|1|dormir
+lit|Lit simple|lit|120|0|6|dormir
+lit_double|Grand lit|lit|230|0|9|dormir
+frigo_vieux|Vieux frigo|cuisine|40|7|0|frigo
+frigo|Frigo économe|cuisine|190|2|3|frigo
+cuisine|Coin cuisine|cuisine|150|3|2|cuisine
+cafe|Machine à café|cuisine|45|1|3|cafe
+machine_laver|Lave-linge|cuisine|160|3|4|-
+ordi_carton|Ordi sur carton|travail|30|2|0|ordi
+bureau|Bureau|travail|130|2|5|ordi
+chaise|Chaise|travail|20|0|2|-
+etabli|Établi|travail|110|0|3|bricoler
+biblio|Bibliothèque|travail|70|0|5|lire
+canape|Canapé|salon|180|0|8|-
+fauteuil|Fauteuil|salon|85|0|5|-
+table_basse|Table basse|salon|40|0|3|-
+table|Table|salon|75|0|4|-
+tele|Télé|salon|170|3|5|tele
+enceinte|Enceinte|salon|55|1|4|-
+commode|Commode|salon|60|0|3|-
+armoire|Armoire|salon|90|0|4|-
+plante|Petite plante|nature|12|0|2|-
+grande_plante|Grande plante|nature|38|0|4|-
+cactus|Cactus|nature|9|0|1|-
+aquarium|Aquarium|nature|95|2|6|-
+chat|Chat|cadeau|30|0|8|jouer_chat
+guitare|Guitare|passion|65|0|4|musique
+synthe|Synthé|passion|120|1|5|musique
+chevalet|Chevalet|passion|48|0|4|peindre
+velo|Vélo|passion|90|0|4|-
+tapis_yoga|Tapis de sport|passion|16|0|2|yoga
+lampadaire|Lampadaire|déco|28|1|4|-
+tapis|Grand tapis|déco|50|0|5|-
+tapis_rond|Tapis rond|déco|32|0|4|-
+affiche|Affiche|mur|10|0|2|-
+tableau|Tableau|mur|26|0|3|-
+miroir|Miroir|mur|22|0|2|-
+horloge|Horloge|mur|14|0|1|-
+etagere|Étagère|mur|24|0|3|-
+guirlande|Guirlande|mur|15|1|4|-
+cartons|Cartons|cadeau|3|0|-2|-

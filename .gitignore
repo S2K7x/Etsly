@@ -1,0 +1,20 @@
+.godot/
+build/
+rapports/photos/
+rapports/robot.md
+*.tmp
+.DS_Store
+# Secrets et signatures
+.env
+.env.*
+*.keystore
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+*.key
+# Claude Code, réglages personnels
+.claude/settings.local.json
+.claude/.etat/
+.claude/worktrees/
+CLAUDE.local.md

@@ -1,0 +1,4 @@
+// id | nom | détail | argent | loyer | paie en % | proches | moral
+quartier|La ville moyenne|Un loyer moyen, des amis pas loin.|260|170|100|50|60
+metropole|La grande ville|Tout est plus cher, et les salaires sont plus hauts.|300|255|124|35|65
+village|La petite ville|Loyer doux, paie plus basse, tout le monde se connaît.|190|120|87|65|55

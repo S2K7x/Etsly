@@ -1,0 +1,569 @@
+// Same ids and same order of choices as the French sheets.
+# forfait
+T Your prepaid card has run out
+? Two offers: a new phone with a 24-month commitment, or a simple plan with your old phone.
+- New phone, 24 months | The screen shines. So does the contract, in very small print.
+- Simple plan, no commitment | Your old phone is slow. So is your bill, in a good way.
+- Nothing for now, just wifi | Free. But your friends sometimes think you live on the moon.
+# forfait_moins_cher
+T Noam pays half as much
+? “You pay almost double for the same plan!” You still have many months of commitment left.
+- Call to negotiate | Hold music. A lot of hold music.
+- Leave right now and pay the exit fee | It stings today. The coming months will be lighter.
+- Let it go, you like your phone | You enjoy the screen. That's a choice too.
+# negocier_oui
+T “We can do something for you”
+? The person on the phone offers credit on your bill, or a small gift.
+- Take the money | Asking cost nothing.
+- Take the free speaker | It has a bit too much bass. Perfect.
+# negocier_non
+T “A contract is a contract”
+? Nothing to be done today.
+- Write down the end date | In your calendar, that day is called “freedom”.
+- Have a good moan with Noam | It doesn't change the price. It changes the evening.
+# sms_colis
+T A text about your parcel
+? “Delivery blocked. Pay a 2-coin fee here.” As it happens, you really are waiting for a parcel.
+- Pay the 2 coins, it's nothing | The page looks like the real one. Your parcel arrives tomorrow, promise.
+- Check in the delivery company's app | The app says: delivery tomorrow, nothing to pay. The text was lying.
+- Delete the message | Deleted. You'll see.
+# carte_piratee
+T 45 coins have vanished
+? A purchase you never made. There was that text, the other day…
+- Block the card and tell the bank | An hour on the phone. The bank gives the money back. You get a new card, and now you know the trick.
+- Wait and see if it stops | You check your account three times a day.
+# carte_encore
+T It didn't stop
+? Another 20 coins. Somebody, somewhere, is eating very well thanks to you.
+- Block the card now | It's over. Earlier would have cost less.
+- Ask Lina to help you | The same thing happened to her. You make the call together.
+# colis_retour
+T A real delivery note
+? The parcel existed! It's waiting at a pick-up point, on the other side of the neighbourhood.
+- Walk there | Inside: a bath mat. You had forgotten.
+- Let it go back | You get a refund. Almost all of it.
+# fuite
+T Something drips under the sink
+? Plop. Plop. A small puddle is moving towards your shoes.
+- Write to Mr Adler, the landlord | “I'll come by soon.” Soon, as in when?
+- Fix the seal yourself | A 4-coin seal. You feel a bit like a wizard.
+- Call a plumber | Ten minutes of work. You look at the bill for longer.
+# fuite_suite
+T Mr Adler is here
+? “The seal is old, that's on me. But your bucket overflowed: the floor has swollen.”
+- Show the message you sent three days ago | He reads the date. “Fine. That's on me too.”
+- Split the cost to stay on good terms | He lends you his drill, with a little smile.
+# etat_lieux
+T The move-in inspection
+? Mr Adler hands you a sheet: “Everything is in good condition, sign here.” You see a stain on the wall.
+- Sign, you have a thousand things to do | Two minutes. He wishes you welcome.
+- Look at everything and take photos | One stain, two scratches, one tired shutter. It's on record.
+- Sign, but add the stain in pen | “You're the careful type, aren't you.”
+# mur_tache
+T “That stain is yours”
+? Mr Adler comes to check the flat. He points at the wall and asks for 45 coins.
+- Show your photos from day one | Date, time, stain. He puts his notebook away.
+- Read the sheet again together | It's in your handwriting, and he signed it.
+- Pay to have some peace | Peace has a price. Yours is 45.
+- Repaint with an old tin found in the cellar | The wall is better than before. Your trousers aren't.
+# fete_lina
+T Midnight, the music gets louder
+? It's Lina's birthday, right above you. You get up early tomorrow.
+- Go up with some crisps | Now you know the whole building. And all the songs.
+- Send her a kind message | “Oops! We'll turn it down at one.” At ten past one, it's quiet.
+- Put a pillow over your head | The pillow has a sense of rhythm.
+# noam_pret
+T Noam needs 40 coins
+? “I'll pay you back next week, promise.” He looks embarrassed.
+- Lend him the 40 | He hugs you, for too long.
+- Give him 15, expecting nothing back | No debt between you. Just a helping hand.
+- Say it isn't possible | He says “I understand”. He does, just a little later.
+# noam_rend
+T Noam pays you back
+? Exactly 40 coins, and a packet of biscuits.
+- Share the biscuits | He eats three quarters of them.
+- Keep the biscuits for tonight | Tonight's you says thank you.
+# noam_oublie
+T Noam has stopped mentioning the 40 coins
+? He's posting photos from a concert. Hmm.
+- Talk to him honestly | He blushes. He gives you 25 back, the rest will follow… maybe.
+- Let it slide | You say nothing. It itches a little.
+# poulet
+T The chicken in the fridge
+? “Use by… yesterday.” It smells fine. It cost 9 coins.
+- Cook it well and eat it | Very cooked. Too cooked. OK.
+- Throw it away and eat pasta | Farewell, chicken.
+- Ask Rosa | “The yoghurt, yes. The chicken, no!” That's a twenty-minute call.
+# poulet_ok
+T Your stomach is fine
+? Nothing. You got lucky this time.
+- Check the dates in the fridge | Two yoghurts will survive. One ham won't.
+- Move on | Life goes on.
+# malade
+T A rough night
+? Your stomach sounds like a washing machine. You can't stand up.
+- Stay in bed and drink water | Half a day with the ceiling. It's getting better.
+- Act as if nothing happened | You pretended all day. Nobody bought it.
+# brulure
+T Ouch! The pan!
+? Your hand touched the hot edge. It's red, small, and it really stings. The water is still boiling.
+- Two minutes under the tap, then finish the dish | The dish is a success. Your hand, less so.
+- Cool water for 20 minutes | 20 minutes is long. Dinner is cold, and so is your hand: good.
+- Ice cubes right away | It soothes… then it stings in a new way.
+# brulure_mal
+T Rosa looks at your hand
+? “Two minutes? Ice cubes? Oh sweetheart, no.”
+- Listen to the whole speech | “Cool water, twenty minutes, and nothing greasy.” You won't forget it now.
+- Go to the pharmacy | They tell you the same thing, with a plaster.
+# mot_de_passe
+T Your password has leaked
+? An online game had its data stolen. You use the same password… everywhere.
+- Change everything tonight | Eleven accounts. You had forgotten seven.
+- Change only the game one | One minute. Done.
+- Change email and bank first | The two doors that open all the others.
+# rien_passe
+T Five days later
+? An alert: someone tried to get into one of your old accounts. They failed.
+- Install a password manager | Only one long password to remember. A sentence, actually.
+- Delete that old account | You were 11. So was your username.
+# compte_vole
+T “Why are you asking me for 50 coins?”
+? Noam got a message from you. It wasn't you. Fifteen other friends got it too.
+- Warn everyone | Some laugh. Rosa was about to pay.
+- Get the account back first | You regain control. Meanwhile, a cousin has paid.
+# capture_lina
+T A screenshot about Lina
+? It shows a horrible message, signed Lina. The building's group chat catches fire.
+- Ask Lina privately | “I never wrote that.” Her voice is shaking.
+- Find out where the picture comes from | The font is wrong. The picture is fake.
+- Stay out of it | The group calms down. Lina noticed who said nothing.
+# voix_rosa
+T Rosa calls you in tears
+? “I've had an accident, send me 60 coins, quick!” It's her voice. The number is unknown.
+- Send the money, it's Rosa! | Sent. She hung up without saying goodbye.
+- Hang up and call her own number | She answers with her mouth full. She never had an accident.
+- Ask something only Rosa knows | “What was my first cat called?” Silence. Then nothing.
+# rosa_surprise
+T “What accident?”
+? Rosa is perfectly fine. Someone copied her voice from a video.
+- Tell the bank and the police | A small part is recovered. The story will help other people.
+- Make up a secret family word | The word is “aubergine”. Don't tell anyone.
+# anniversaire_rosa
+T Rosa's birthday
+? She says she doesn't want anything. She says that every year.
+- A beautiful scarf | “You shouldn't have!” She wears it all evening.
+- Cook with her | She finally gives you the real recipe.
+- A sung voice message | Out of tune from start to finish. She plays it four times.
+# week_end
+T A weekend by the sea?
+? Noam has a spare seat in the car. They leave in an hour.
+- Go | Sand everywhere, even in the toothpaste.
+- Say no, but invite him to dinner on Tuesday | He talks about the sea all through the meal.
+- Stay in and relax | Silence. The real kind. That's good too.
+# linge
+T Nothing clean left
+? All that's left is a “Holidays 2019” T-shirt and one sock.
+- Go to the launderette | An hour watching it spin. Almost meditation.
+- Wash it all in the sink | Your arms now understand why machines were invented.
+- Wear the “Holidays 2019” T-shirt | Three people ask you where that was.
+# linge_rose
+T Everything has turned pink
+? A red sock was hiding in the whites.
+- Own the pink | Your new signature look.
+- Buy the basics again | White. For now.
+# vente_flash
+T −60%, 12 minutes left!
+? The speaker you want: “90” crossed out, 36 coins. A countdown is flashing.
+- Buy it fast | It's good. Tomorrow the same countdown starts again.
+- Compare elsewhere | Three sites, two reviews, one coffee.
+- Close the page | Ten minutes later, you've forgotten about it. Almost.
+# prix_vrai
+T It was a good price
+? Elsewhere, it costs 55. The flash sale is over, but one shop has it for 40.
+- Get it for 40 | Four coins more, and zero regrets.
+- Keep waiting | It will still be there next month.
+# prix_faux
+T The crossed-out price was made up
+? Everywhere else, it costs 34. It never cost 90.
+- Get it cheaper | You read price tags differently now.
+- Keep your money | Your curiosity earned you 34 coins.
+# essai_gratuit
+T One month free
+? Every series there is. You just have to give your card. “Cancel any time.”
+- Try it and set a reminder | You write: cancel this before it ends.
+- Try it, and see what happens | Three episodes. OK, seven.
+- Say no | You go to bed early. You miss the theme tune a little.
+# essai_rappel
+T Your reminder goes off
+? “CANCEL THE SERIES!” says your phone. Season 2 is out on Friday.
+- Cancel | Six screens ask if you're really leaving. Yes.
+- Keep it, you really use it | A chosen expense isn't a forgotten one.
+# essai_fin
+T Hm, 8 coins gone
+? The trial is over, and the subscription started by itself. You haven't watched anything this week.
+- Stop the subscription | Grey button, right at the bottom, tiny. Found it.
+- Keep it and watch more | You have to get your money's worth. Says everyone.
+# coussin
+T A little set aside?
+? The bank offers a separate account. The money sleeps there, but you can wake it up.
+- Set 60 coins aside | You feel a bit more solid. That's the idea.
+- Treat yourself instead | A very, very good meal.
+- Keep it all within reach | Ready for anything. Even for spending it all.
+# panne_frigo
+T The old fridge coughs
+? Then it goes quiet. Inside, the ice cream is turning into soup.
+- Use your cushion | Fixed within the day. It isn't even a drama.
+- Pay for the repair | It starts up again, grumbling. It uses just as much power.
+- Live without it for a few days | Tins, and a forty-minute tutorial. It works again!
+# dent
+T A throbbing tooth
+? It hurts when you drink something cold. And hot. And when you breathe.
+- See a dentist now | A small cavity. Ten minutes, and it's over.
+- Wait for the next payday | You chew on the left. Only on the left.
+- Pay with your cushion | This is exactly what it's for.
+# dent_pire
+T The tooth has won
+? You can't sleep any more. Treatment now costs 95 coins.
+- Pay in several parts | You half smile, because of the anaesthetic.
+- Look for a low-cost clinic | Two hours of waiting, and very kind people.
+# assurance
+T What about your insurance?
+? “If the water reaches the neighbour, who pays?” asks Mr Adler. In some countries, every tenant must have one.
+- Take insurance at 6 a month | You sign after reading the page of exceptions.
+- Take your chances | Six coins saved every month. For now.
+# degat_eaux
+T It's raining in your kitchen
+? A pipe burst upstairs. Your wall and your floor drank it all.
+- Call the insurance | Photos, form, waiting… then they pay almost everything.
+- Have it fixed at your own expense | It's dry. So is your account.
+- Mop and dry for hours | Lina comes down with three towels and a cake.
+# fiche_paie
+T Your payslip
+? Lines, numbers, strange words. The total at the bottom looks small.
+- Read it all, line by line | Gross, deductions, net. It starts to make sense.
+- Put the sheet in a drawer | With the batteries and the rubber bands.
+- Ask Rosa | “Look at the gross, then the net.” She should have been a teacher.
+# paie_erreur
+T One day is missing
+? You worked five days. The sheet counts four.
+- Write a clear message, with the dates | “Thanks for spotting it, it's fixed.”
+- Mention it quickly in the corridor | “Oh really? I'll look into it.”
+# paie_oubli
+T Nobody looked into it
+? A week later, still nothing.
+- Send a written message | This time, there's a trace. And an answer.
+- Let it go | One day given away. Without a ribbon.
+# paie_corrigee
+T It's been fixed
+? The missing day arrives in your account.
+- Perfect | You keep your payslips now, just in case.
+# paie_ok
+T It all adds up
+? Everything is right. And now you know how to read this sheet.
+- File it in a proper folder | You write “Pay” on it. Very classy.
+- Explain it to Noam | “Net is what you actually get.” He takes a photo of his own.
+# heures_sup
+T “Can you stay tonight?”
+? Someone is missing. You had plans with Noam.
+- Stay | Extra hours are paid extra. You checked.
+- Just say no | The Earth keeps turning.
+- Stay one hour, in exchange for a free Friday | It's a deal. By message, to keep a trace.
+# trop_plein
+T Everything is piling up
+? The dishes, the messages, the tiredness. You've been looking at the wall for ten minutes.
+- Drop everything and sleep | The wall will still be there tomorrow.
+- Ask Noam for a hand | He's terrible at washing up. It's perfect.
+- Grit your teeth and finish | Everything is finished. So are you.
+# coup_blues
+T Grey days
+? For a while now, you haven't felt like doing anything.
+- Call Rosa and tell her everything | She listens. She doesn't fix anything, and it helps anyway.
+- Talk to a professional | It's strange at first. Then it makes some room.
+- Go for a walk, even ten minutes | Ten minutes turned into forty.
+# conseil_budget
+T Your account is in the red
+? Lina sees your face on the stairs. “I've been there. Shall we look at it together?”
+- Go to the budget help association | A lady, a table, some emergency aid. You can breathe.
+- Ask Rosa | “I trust you.” You will pay her back, for sure.
+- Take a small job this weekend | You carry boxes. Your arms remember it.
+# refuge
+T The shelter needs hands
+? Thirty dogs, four volunteers, one Saturday.
+- Go | An old dog falls asleep on your foot. You don't move any more.
+- Give 10 coins | That pays for the week's dog food.
+- Not this time | You keep the address.
+# chat_palier
+T A cat on your doorstep
+? It looks at you as if you were late.
+- Adopt it | It picks your pillow. That wasn't a question.
+- Look for its family | Its name is Biscuit. A little girl cries with joy.
+- Give it some tuna, and that's all | It leaves without saying thanks.
+# cour_immeuble
+T What to do with the courtyard?
+? Residents' meeting: a vegetable garden, bike parking or benches? Everyone has one vote.
+- Go and vote | The benches win by one vote. Yours.
+- Present a drawing of the project | They keep your idea: benches surrounded by tomatoes.
+- Let the others decide | They chose without you. That's how it works.
+# demenagement
+T Noam is moving
+? Fifth floor. No lift. A piano.
+- Carry things with him | The piano is upstairs. Your back is still on the third floor.
+- Buy the pizzas | Without you, they'd have eaten crackers.
+- You really have too much to do | He sends a photo of the piano, stuck.
+# scene_ouverte
+T A slot tonight, at the café
+? Someone cancelled. Ten minutes on stage, in two hours.
+- Go for it | One missed note, two saved, a whole room clapping along.
+- Get ready for next time | You practise until Lina bangs on the ceiling. In time.
+- Film it at home and post it | Forty views. Eleven of them by Rosa.
+# billet
+T A half-price ticket
+? No exchange, no refund. It leaves in two months. Maybe.
+- Take it | It's real now. Your heart beats fast.
+- Take the cancellable option, for more | You pay for the right to change your mind.
+- Wait until you have real dates | The price goes back up. Your account hasn't moved.
+# billet_annulable
+T Still want to go?
+? It's the last day to change your mind. Your bag is waiting by the door.
+- Go, and improvise everything | You stayed with lovely people and ate something purple.
+- Cancel and get your money back | Three clicks, and it all comes back. That's what the option is for.
+
+# billet_depart
+T The little trip
+? Three days, one bag, an unknown town.
+- Improvise everything | You stayed with lovely people and ate something purple.
+- Follow your plan | You saw it all. Even the brush museum.
+# refuge_veto
+T A kitten to feed at night
+? The shelter needs someone for three nights. A bottle every three hours.
+- Say yes | Three broken nights. It purrs like an engine.
+- Share the nights with Lina | She calls it Moustache. And you, Doctor.
+- Not this week | Someone else said yes. You think about the kitten.
+# buffet
+T A meal for twelve
+? Lina is celebrating her diploma. “Will you cook? I'll pay for the food. And how much do you want for it?”
+- Ask for a real price | Saying your price out loud was the hardest part.
+- Do it as a gift | Ten people ask for your card. You don't have a card.
+- Turn it down, it's too big | They order in. It isn't as good.
+# silence
+T “Are you still alive?”
+? Noam hasn't heard from you in a long time.
+- Call him right now | An hour on the phone. You said nothing important. It was important.
+- Say it's a busy time | “OK. Tell me when things get better?”
+- Answer later | Later becomes very late.
+# photo_genante
+T That photo of you
+? Mouth open, doughnut in hand. Noam posted it. 214 hearts.
+- Laugh and share it | You are officially the doughnut person.
+- Ask him to take it down | “Oh, sorry.” It disappears in two minutes. From his page, at least.
+- Post a worse one of him | The doughnut war has begun.
+# credit_minute
+T “80 coins in 5 minutes!”
+? No papers, no questions. At the bottom, in light grey: 120 to pay back.
+- Accept | The money is here. So is the 120, just later.
+- Sell some old things | Your old skateboard makes someone happy.
+- Tighten your budget this month | Pasta. Rice. Pasta. One olive, on Sunday.
+# cours_du_soir
+T A class near your place
+? A four-evening workshop. The teacher looks fascinating, and slightly mad.
+- Repair class | You took a toaster apart. And put it back together.
+- Public speaking class | You talked about a spoon for three minutes. They clapped.
+- Borrow the book from the library | Free. You just have to open it.
+# facture_electricite
+T A hefty bill
+? Electricity has gone up. Something is using power, but what?
+- Hunt down the appliances | Guilty: the old fridge. Accomplice: the heater behind the curtain.
+- Put on a jumper | It's Rosa's jumper. It has fir trees on it.
+- Pay and forget | Forgotten. Until next month.
+# malaise_rue
+T Someone collapses in the street
+? A man is sitting on the ground, very pale. People slow down, then walk on.
+- Call emergency services right away | A calm voice guides you, question by question. They're coming.
+- Talk to him first, then call | He answers: he hasn't eaten. You call anyway, and they tell you what to do.
+- Look for someone who knows what to do | A pharmacist comes. “Good. Now call emergency services.”
+# porte_ouverte
+T An unexpected message
+? Another company saw your profile. “Can we talk?”
+- Go, out of curiosity | Nothing concrete. But you know better what you're worth.
+- Tell your team about it | “We want to keep you.” A small bonus comes in.
+- Say thanks, not now | You're happy here. That's an answer.
+# tirelire
+T Your cushion has grown
+? You had forgotten that account. There's a bit more than expected.
+- Let it sleep | Knowing it's there is already something.
+- Take some of it for yourself | There's enough left for a fridge. Maybe.
+# cu_sel
+T The soup is too salty
+? Twelve bowls to serve in ten minutes. The chef hasn't tasted it yet.
+- Stretch it with water and potatoes | Less salty, a bit bland. Twelve bowls come back empty.
+- Tell the chef | She grumbles, then shows you how to rescue it.
+- Serve it fast with lots of cream | Cream hides many things.
+# cu_retour
+T Table 4 sends the bowl back
+? “It tastes like the sea.”
+- Apologise and offer a dessert | They leave happy. The chef saw it all.
+- Say that's the recipe | The chef tastes it. Silence.
+# cu_ouf
+T Nobody said anything
+? One customer even asks for the recipe.
+- Write down the cream idea | Some mistakes taste good.
+- Taste it earlier next time | One spoonful, before every service.
+# cu_allergie
+T “Are there nuts in it?”
+? A customer is allergic. You think there aren't any. You're not certain.
+- Stop and check the label | Traces of nuts. You've just kept her out of hospital.
+- Choose another dish with her, labels in hand | You read everything, line by line. She comes back the next week.
+- Shout the question to the whole kitchen | Three noes, one yes. The yes was right.
+# cu_rush
+T Twenty orders at once
+? A coachload of tourists has just walked in.
+- Do everything in order of arrival | The last ones wait a long time, but everything is right.
+- Group the identical dishes | Eight omelettes at once. Only one breaks.
+- Offer a single menu | “The coach special!” That was bold.
+# cu_reste
+T Ten portions too many
+? Service is over. The rule says to throw them away.
+- Suggest giving them to a charity | The chef makes the call. From now on, it's every evening.
+- Take one home, with the chef's permission | She puts it in a box for you. “Eat.”
+- Follow the rule | It's clean, it's quick, and it's a shame.
+# bo_cadeau
+T “It's for my son, he's 15”
+? The customer has a small budget and no idea. The expensive game earns you a bonus.
+- Ask questions about his son | He draws. A sketchbook and three pens: spot on.
+- Suggest the expensive game | He hesitates, then pays.
+- Let him look around in peace | He leaves with a card, and a polite smile.
+# bo_echange
+T He's back, game in hand
+? “My son already had it.”
+- Exchange it with a smile | He leaves with the sketchbook. He'll be back.
+- Remind him of the rule: no returns | It's written there. He won't be back.
+# bo_merci
+T “He loved it!”
+? The father came back just to tell you.
+- Ask for his son's name | Yoni. You'll remember it in December.
+- Show him the sequel | It's out on Thursday. He has already reserved it.
+# bo_caisse
+T The till is 8 coins short
+? You've counted three times. Maybe you gave someone the wrong change.
+- Say so right away | “It happens. Thanks for telling me.” You find the mistake together.
+- Make it up from your own pocket | The till is right. You keep the doubt.
+- Count one more time | One note stuck to another! Exactly eight coins.
+# bo_vol
+T A hand in a bag
+? A teenager slips a cap into a bag. Their hands are shaking.
+- Say: “Shall I ring that up for you?” | The cap goes back on the shelf. Nobody saw a thing, except the two of you.
+- Call the manager | Those are the instructions. She handles it, calmly.
+- Say nothing | In the evening, the stock count says it for you.
+# bo_vitrine
+T The window display is yours
+? “Do what you like, as long as people stop.”
+- A funny scene made of cardboard | A cardboard dog on a skateboard. People take photos.
+- The products that sell best | Fewer photos. More sales.
+- Ask passers-by what they think | “More colour!” say eight people out of ten.
+# ve_frein
+T “Just the brakes, quick!”
+? The customer is in a hurry. You can also see a cracked wheel.
+- Show the wheel and explain | He turns pale. He'll take the bus today.
+- Do only the brakes | That's what he asked for.
+- Lend him a bike and keep his | He comes back with croissants.
+# ve_retour
+T The bike is back. On foot.
+? The wheel broke. He isn't hurt, but he isn't happy.
+- Admit you had seen it | It's hard to say. Your boss respects you for it.
+- Offer the repair for free | A new wheel, and a customer who stays.
+# ve_rien
+T The wheel held
+? He drops by, all smiles. The crack is still there.
+- Tell him about it this time | “Oh, thank you. Please change it!”
+- Change the wheel without a word | He'll never know. You will.
+# ve_bruit
+T A mysterious noise
+? Click. Click. Only uphill, says the customer.
+- Go for a ride on the bike | It's the pedal, not the chain. You had to climb the hill.
+- Take it all apart, piece by piece | Found it! Three hours for one screw.
+- Ask her to show you | She pedals, you listen. Two minutes.
+# ve_neuf
+T Repair or replace?
+? Fixing this old bike costs 60. A new one, 90. The customer asks what you think.
+- Repair it | He's had it since he was 12. There are tears in his eyes.
+- Recommend the new one | Lighter, two-year guarantee. The old one gets recycled.
+- Show him both sums | He thinks it over. His bike, his choice.
+# ve_apprenti
+T A trainee is watching you
+? Your boss is out. She's 15 and has a thousand questions.
+- Let her use the tool, and help her | First puncture fixed. She has grease up to her eyebrows.
+- Show her how you do it | Explaining is learning a second time.
+- Finish your own work first | She tidies the workshop. It has never been so clean.
+# an_peur
+T A terrified dog
+? It's shaking under the table. The next appointment is already waiting.
+- Sit on the floor and wait | Six minutes. Then a cold nose against your hand.
+- Ask the owner to call it | It comes out for her. And a little for the cheese.
+- Lift it gently, with a colleague | Two of you, no forcing. You're on time.
+# an_prix
+T “I can't pay”
+? The cat needs treatment. The man is clutching his cap.
+- Look for aid or a way to pay in parts | A charity pays half. That exists, you just had to know.
+- Talk to the vet about it | She finds a cheaper treatment.
+- Give 15 coins of your own | He cries. Your boss says: “Not every time, OK?”
+# an_dose
+T A doubt about the dose
+? The label says 5. Your sheet says 0.5. The vet is busy.
+- Interrupt her | 0.5! “Always disturb me for that.”
+- Wait until she's finished | Twenty minutes. Better late than ten times too much.
+- Redo the sum with a colleague | Two heads, one result: 0.5. Then you have it confirmed.
+# an_adieu
+T One last visit
+? An old cat, a family, a long silence.
+- Stay with them | You hardly say a word. They'll write you a card.
+- Prepare the room, then leave them | Soft light, a blanket. That's already a lot.
+- Ask a colleague to take over | Knowing your limits is part of the job too.
+# cy_clic
+T “I clicked…”
+? An employee opened a fake message. She's speaking very quietly.
+- Thank her for saying so, then isolate the computer | Because she spoke up fast, nothing is lost.
+- Cut the whole network | The attack is stopped. So is the rest of the company.
+- First find out what the file does | You open the file in a sealed box, to watch it.
+# cy_propage
+T Three more computers
+? While you were looking, it copied itself.
+- Isolate all three, then warn people | Next time: isolate first, understand later.
+- Call the whole team | One night, five pizzas, zero data lost.
+# cy_sauve
+T You understood the trap
+? The program was waiting for midnight to lock all the files.
+- Write a simple alert for everyone | Six lines, zero complicated words. Everyone reads it.
+- Share the analysis with other teams | A hospital thanks you. It was about to open the same message.
+# cy_patron
+T The director wants “1234”
+? “It's been my password for ten years, and I'm in a hurry.”
+- Show him how fast it can be guessed | Less than a second. He stops laughing.
+- Set up a password manager for him | Nothing left to remember. He loves it. He tells everyone.
+- Accept it for today | “Thanks, you're cool.” Hmm.
+# cy_intrus
+T Someone got in
+? Through the director's account. Obviously.
+- Close the access and explain everything | He changes his password. And his tone.
+- Find out what was read | Two files. The people concerned have to be told.
+# cy_tenu
+T Nothing. For now.
+? “1234” is still there. It keeps you up at night.
+- Insist, with humour | You give him a “12345” key ring. He gets it.
+- Set the rule for everyone | Twelve characters minimum. Two days of grumbling.
+# cy_mamie
+T “My computer is broken”
+? On the phone, an 82-year-old lady. The screen is black.
+- Guide her step by step | It was the plug. You both laugh.
+- Take control remotely | Impossible: no power. It was the plug.
+- Suggest an appointment | She has tea ready for you. It was the plug.
+# cy_mise_a_jour
+T The 5 pm update
+? It fixes a serious flaw. It could also block everything. It's Friday.
+- Test it on a single computer | One printer goes mad. Only one, luckily.
+- Roll it out everywhere | You cross your fingers. An advanced technique.
+- Wait until Monday, and keep watch | You check the logs all weekend. All quiet.
+# cy_bloque
+T Nothing starts any more
+? Forty blue screens. The weekend is off to a great start.
+- Go back to the backup | Without a backup, you'd cry. With one, you sigh.
+- Ask the team for help | “We've all been there.” They're on their way.

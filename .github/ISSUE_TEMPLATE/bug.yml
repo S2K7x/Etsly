@@ -1,0 +1,17 @@
+name: Bug
+description: Quelque chose ne marche pas
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Cette page est publique : n'écris pas ton nom, ton âge ni ton adresse."
+  - type: textarea
+    id: constat
+    attributes: {label: "Que s'est-il passé, et qu'attendais-tu ?"}
+    validations: {required: true}
+  - type: textarea
+    id: etapes
+    attributes: {label: "Comment le refaire ?"}
+  - type: input
+    id: appareil
+    attributes: {label: "Appareil et langue du jeu", placeholder: "Pixel 8, français"}

@@ -1,0 +1,6 @@
+// id | nom | lieu | paie par jour | compétence | demande | détail
+cuisine|Aide en cuisine|Le restaurant de la place|66|cuisine|-|Préparer, goûter, tenir le rythme.
+boutique|Vente en boutique|La boutique Pop|65|relation|-|Accueillir, conseiller, tenir la caisse.
+velo|Mécanique vélo|L'atelier Roue Libre|70|technique|comp:technique>=1|Chercher la panne, réparer, expliquer.
+animaux|Aide vétérinaire|La clinique des Tilleuls|72|soin|comp:soin>=2|Rassurer les animaux, aider aux soins.
+cyber|Support et cybersécurité|Le centre Bouclier|78|technique|comp:technique>=3 comp:relation>=1|Aider les gens, repérer les attaques.

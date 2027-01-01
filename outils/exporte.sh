@@ -1,0 +1,39 @@
+#!/bin/sh
+# sh outils/exporte.sh web|ios|android
+set -e
+cd "$(dirname "$0")/.."
+P=$1; D=build/$P; mkdir -p "$D"; touch build/.gdignore
+case $P in
+web) sh outils/godot.sh 200 --headless --path . --export-release web "$D/index.html"
+     ls -la "$D"; for f in "$D"/*.wasm "$D"/*.pck "$D"/*.js; do printf '%s %s Mo compressé\n' "$f" "$(gzip -c "$f" | wc -c | awk '{printf "%.1f",$1/1048576}')"; done ;;
+ios) sh outils/godot.sh 300 --headless --path . --export-debug ios "$D/etsly.ipa"
+     # Le modèle Godot du simulateur n'existe qu'en x86_64 : on compile aussi pour un vrai iPhone (sans signature).
+     for CIBLE in "iphoneos arm64" "iphonesimulator x86_64"; do
+       set -- $CIBLE
+       printf '%s : ' "$1"
+       xcodebuild -project "$D/etsly.xcodeproj" -scheme etsly -configuration Debug -sdk $1 -arch $2 ONLY_ACTIVE_ARCH=NO -derivedDataPath "$D/dd" CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E '^\*\* BUILD|error:' | tee "$D/resultat.txt"
+       grep -q 'BUILD SUCCEEDED' "$D/resultat.txt" || exit 1
+     done ;;
+android)
+     # Réglages Godot à part, dans build/ : ceux de l'utilisateur ne changent pas.
+     J=${JAVA_HOME:-/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home}
+     K=${ANDROID_HOME:-$HOME/Library/Android/sdk}
+     [ -x "$J/bin/java" ] && [ -d "$K/build-tools" ] || { echo "Java ou les outils Android manquent ($J, $K)"; exit 1; }
+     M="$PWD/build/maison"; G="$M/Library/Application Support/Godot"; mkdir -p "$G"
+     ln -sfn "$HOME/Library/Application Support/Godot/export_templates" "$G/export_templates"
+     [ -f build/essai.keystore ] || "$J/bin/keytool" -genkeypair -keyalg RSA -keysize 2048 -validity 10000 -alias androiddebugkey -keypass android -storepass android -dname "CN=Essai" -keystore build/essai.keystore 2>/dev/null
+     cat > "$G/editor_settings-4.7.tres" <<FIN
+[gd_resource type="EditorSettings" format=3]
+
+[resource]
+export/android/java_sdk_path = "$J"
+export/android/android_sdk_path = "$K"
+export/android/debug_keystore = "$PWD/build/essai.keystore"
+export/android/debug_keystore_user = "androiddebugkey"
+export/android/debug_keystore_pass = "android"
+FIN
+     rm -f "$D/etsly.apk"
+     HOME="$M" sh outils/godot.sh 300 --headless --path . --export-debug android "$D/etsly.apk"
+     [ -s "$D/etsly.apk" ] || exit 1
+     ls -l "$D/etsly.apk" ;;
+esac

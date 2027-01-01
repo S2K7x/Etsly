@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"etsly-web","runtimeExecutable":"python3","runtimeArgs":["outils/serveur.py","8090"],"port":8090}]}

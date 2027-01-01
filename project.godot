@@ -1,0 +1,46 @@
+config_version=5
+
+[application]
+
+run/low_processor_mode=true
+run/low_processor_mode.ios=false
+config/quit_on_go_back=false
+
+config/name="Etsly"
+config/version="0.1.0"
+run/main_scene="res://scenes/principal.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/icone.png"
+boot_splash/bg_color=Color(0.17, 0.153, 0.251, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+Son="*res://scenes/son.gd"
+Reglages="*res://scenes/reglages.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=450
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://trad/ui.en.translation", "res://trad/ui.he.translation")
+locale/fallback="fr"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=1
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
