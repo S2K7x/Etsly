@@ -13,6 +13,10 @@ ios) sh outils/godot.sh 300 --headless --path . --export-debug ios "$D/etsly.ipa
        /usr/libexec/PlistBuddy -c "Delete :$CLE" "$D/etsly/etsly-Info.plist" 2>/dev/null || true
      done
      grep -A1 UsageDescription "$D/etsly/etsly-Info.plist" | grep -q '<string></string>' && { echo "Autorisation iPhone sans texte"; exit 1; }
+     # Équipe Apple lue dans le certificat de ce Mac, écrite seulement dans build/ : le dépôt est public.
+     EQUIPE=$(security find-certificate -c "Apple Development" -p 2>/dev/null | openssl x509 -noout -subject -nameopt multiline 2>/dev/null | sed -n 's/.*organizationalUnitName *= *//p')
+     if [ -n "$EQUIPE" ]; then sed -i '' "s/0000000000/$EQUIPE/g" "$D/etsly.xcodeproj/project.pbxproj"; echo "Équipe Apple : réglée"
+     else echo "Équipe Apple : à choisir dans Xcode"; fi
      # Le modèle Godot du simulateur n'existe qu'en x86_64 : on compile aussi pour un vrai iPhone (sans signature).
      for CIBLE in "iphoneos arm64" "iphonesimulator x86_64"; do
        set -- $CIBLE

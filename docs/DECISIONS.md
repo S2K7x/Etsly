@@ -11,6 +11,8 @@ Ce fichier prime sur les autres documents. Seul Shai décide ; Claude propose.
 | 2027-01-01 | Dépôt : github.com/S2K7x/Etsly |
 | 2027-01-01 | Public : **15-25 ans** (Q1). Hors catégorie Enfants des stores. Les 15-17 ans restent mineurs : règles ci-dessous |
 | 2027-01-01 | Le lien web pour les testeurs viendra plus tard |
+| 2027-01-01 | Pour l'instant, Shai est la seule personne qui joue, sur son iPhone. Les autres joueurs viendront plus tard |
+| 2027-01-01 | Shai s'occupe des relectures : hébreu, anglais, droit, argent, santé |
 | 2027-01-01 | Simulateur de vie après 18 ans, pixel art isométrique dessiné par du code, maison et personnage à soi |
 
 ## À décider, dans cet ordre

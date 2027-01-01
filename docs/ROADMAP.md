@@ -25,7 +25,7 @@ On passe à la suite quand le critère est atteint, pas à une date. Une tâche 
 | ID | Tâche | Qui | État | Réussi quand |
 |---|---|---|---|---|
 | ETS-005 | Choisir le premier parcours à tester (Q4) | Ensemble | prêt | Écrit dans `DECISIONS.md` |
-| ETS-002 | Jouer 5 min sur un vrai téléphone : son, fluidité, clarté | Shai | prêt | 3 remarques notées |
+| ETS-002 | Jouer 5 min sur un vrai téléphone : son, fluidité, clarté | Shai | en cours, sur iPhone | 3 remarques notées |
 | ETS-003 | Vérifier le nom Etsly (marque proche : Etsy) | Ensemble | prêt | Avis d'un professionnel, ou autre nom |
 | ETS-004 | Mettre le jeu en ligne par lien web | Shai | bloqué : plus tard, choix de Shai | Le lien s'ouvre sur un téléphone |
 | ETS-006 | Coller 5 discussions Reddit, liste dans `recherche/reddit-a-coller.md` | Shai | prêt | Claude en tire un résumé et des idées |
@@ -47,11 +47,11 @@ On passe à la suite quand le critère est atteint, pas à une date. Une tâche 
 ### Bêta (il faut des personnes)
 | ID | Tâche | Qui | État | Réussi quand |
 |---|---|---|---|---|
-| ETS-030 | 5 jeunes jouent une semaine de jeu | Shai | bloqué : ETS-004 | Au moins 3 rejouent sans qu'on leur demande |
+| ETS-030 | 5 jeunes jouent une semaine de jeu | Shai | bloqué : plus tard, choix de Shai | Au moins 3 rejouent sans qu'on leur demande |
 | ETS-031 | 10 personnes extérieures jouent | Shai | bloqué : ETS-030 | La moitié revient le lendemain |
 | ETS-032 | 14 jours sans bug bloquant | Ensemble | bloqué : ETS-031 | Journal des bugs vide |
-| ETS-033 | Relecture de l'hébreu et de l'anglais par des natifs | Shai | prêt | Corrections intégrées |
-| ETS-034 | Relecture des faits de droit, d'argent et de santé | Shai | prêt | Accord d'une personne compétente |
+| ETS-033 | Relecture de l'hébreu et de l'anglais par des natifs | Shai | en cours, Shai s'en occupe | Corrections intégrées |
+| ETS-034 | Relecture des faits de droit, d'argent et de santé | Shai | en cours, Shai s'en occupe | Accord d'une personne compétente |
 
 ### Argent et stores
 | ID | Tâche | Qui | État | Réussi quand |
