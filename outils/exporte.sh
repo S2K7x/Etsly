@@ -7,6 +7,12 @@ case $P in
 web) sh outils/godot.sh 200 --headless --path . --export-release web "$D/index.html"
      ls -la "$D"; for f in "$D"/*.wasm "$D"/*.pck "$D"/*.js; do printf '%s %s Mo compressé\n' "$f" "$(gzip -c "$f" | wc -c | awk '{printf "%.1f",$1/1048576}')"; done ;;
 ios) sh outils/godot.sh 300 --headless --path . --export-debug ios "$D/etsly.ipa"
+     # Le jeu n'a ni caméra ni photos : Godot écrit quand même ces demandes, vides, qu'Apple refuse.
+     # Le micro garde un texte : le moteur contient la fonction, même si le jeu ne s'en sert pas.
+     for CLE in NSCameraUsageDescription NSPhotoLibraryUsageDescription; do
+       /usr/libexec/PlistBuddy -c "Delete :$CLE" "$D/etsly/etsly-Info.plist" 2>/dev/null || true
+     done
+     grep -A1 UsageDescription "$D/etsly/etsly-Info.plist" | grep -q '<string></string>' && { echo "Autorisation iPhone sans texte"; exit 1; }
      # Le modèle Godot du simulateur n'existe qu'en x86_64 : on compile aussi pour un vrai iPhone (sans signature).
      for CIBLE in "iphoneos arm64" "iphonesimulator x86_64"; do
        set -- $CIBLE
