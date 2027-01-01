@@ -319,4 +319,4 @@ func reglages(retour: Callable, v: Vie = null) -> void:
 	c.add_child(p)
 	c.add_child(UI.bouton(UI.T("Retour"), retour, "ok"))
 	if v: c.add_child(UI.bouton(UI.T("Menu"), titre, "maison", "nuit"))
-	c.add_child(UI.texte("%s %s" % [UI.T("Version"), ProjectSettings.get_setting("application/config/version")], 20, Color("#a79bc8"), true))
+	c.add_child(UI.texte("%s %s" % [UI.T("Version"), ProjectSettings.get_setting("application/config/version")], 21, Color("#a79bc8"), true))

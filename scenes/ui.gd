@@ -3,6 +3,9 @@ class_name UI extends RefCounted
 
 const ENCRE := Color("#33284a")
 const DOUX := Color("#6c5f80")
+const BLOQUE := Color("#54486a")   # titre d'un choix bloqué, lisible sur le cadre gris
+const RAISON := Color("#8a1f27")   # pourquoi un choix est bloqué, sur le cadre gris
+const DOIGT := 81                  # 44 points sur un iPhone : plus petit bouton permis
 const CLAIR := Color("#fff6e3")
 const ROUGE := Color("#b3323a")
 const VERT := Color("#22713a")
@@ -111,7 +114,7 @@ static func touche(contenu: Control, f: Callable, style := "calme", haut := 84, 
 	var p := PanelContainer.new()
 	p.add_theme_stylebox_override("panel", StyleBoxEmpty.new())
 	p.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	p.custom_minimum_size.y = haut
+	p.custom_minimum_size = Vector2(DOIGT, maxi(haut, DOIGT))
 	p.mouse_filter = Control.MOUSE_FILTER_PASS
 	var b := Button.new()
 	b.mouse_filter = Control.MOUSE_FILTER_PASS
@@ -150,9 +153,14 @@ static func onglet(s: String, ic: String, f: Callable, style := "calme") -> Pane
 	var i := icone(ic, 42)
 	i.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	c.add_child(i)
-	var l := texte(s, 20, CLAIR if style == "nuit" else ENCRE, true)
+	var l := texte(s, 21, CLAIR if style == "nuit" else ENCRE, true)
 	l.autowrap_mode = TextServer.AUTOWRAP_OFF
 	l.clip_text = true
+	# Un mot trop long rétrécit un peu au lieu d'être coupé.
+	l.resized.connect(func():
+		var n := taille(21)
+		while n > 21 and l.get_theme_font("font").get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, n).x > l.size.x: n -= 1
+		if n != l.get_theme_font_size("font_size"): l.add_theme_font_size_override("font_size", n))
 	c.add_child(l)
 	return touche(c, f, style, 96, true, 5)
 
@@ -163,8 +171,8 @@ static func ligne(s: String, sous: String, f: Callable, ic: Variant = "", droite
 	elif ic: r.add_child(icone(ic, 48))
 	var c := colonne(0)
 	c.alignment = BoxContainer.ALIGNMENT_CENTER
-	c.add_child(texte(s, 27, ENCRE if actif else DOUX))
-	if sous: c.add_child(texte(sous, 22, DOUX if actif else ROUGE))
+	c.add_child(texte(s, 27, ENCRE if actif else BLOQUE))
+	if sous: c.add_child(texte(sous, 22, DOUX if actif else RAISON))
 	r.add_child(c)
 	if droite: r.add_child(court(droite, 26))
 	return touche(r, f, style, 88, actif)

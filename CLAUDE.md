@@ -14,7 +14,7 @@ Jeu mobile en pixel art isométrique : un simulateur de vie de 18 à 20 ans, pou
 | Commande | Résultat attendu |
 |---|---|
 | `make rapide` | traductions, compilation, tests unitaires : `RAPIDE : TOUT EST BON` (quelques secondes) |
-| `make check` | 8 lignes « ok » puis `TOUT EST BON` (environ 3 min), obligatoire avant une pull request |
+| `make check` | 9 lignes « ok » puis `TOUT EST BON` (environ 3 min), obligatoire avant une pull request |
 | `make robot` | 1 000 vies simulées, écrit `rapports/robot.md` |
 | `make photos L=he` | captures de tous les écrans dans `rapports/photos` (sur le Mac) |
 | `make jouer` / `make web` / `make android` / `make ios` | lancer ou fabriquer ; détails dans la skill `essayer` |
@@ -35,6 +35,7 @@ Dans le cloud : `sh outils/installe_linux.sh`, puis `export GODOT="$HOME/.local/
 - Chaque événement garde un choix possible avec 0 pièce. Le choix prudent n'est jamais réservé aux riches.
 - Un fait de santé, d'argent ou de droit a une source dans `docs/SOURCES.md`.
 - Pas de compte, de publicité, d'achat, de statistiques envoyées ni de réseau tant que Q3 est ouverte dans `DECISIONS.md`.
+- Lisible sur téléphone : texte de 21 au moins, contraste de 4,5, bouton de `UI.DOIGT` au moins. `tests/parcours.gd` le refuse sinon.
 - Tout texte affiché passe par `UI.T(...)` et existe dans `trad/ui.src`.
 - Le dépôt est **public** : aucun secret, aucune donnée personnelle, aucun nom de testeur.
 - Ne jamais affaiblir un test pour le faire passer.

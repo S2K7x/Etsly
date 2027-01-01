@@ -37,7 +37,8 @@ On passe à la suite quand le critère est atteint, pas à une date. Une tâche 
 | ETS-011 | Sourcer par pays `proprietaire`, `droits`, `image`, `fiche_paie`, `decouvert`, `parler`, `secours` | Claude | à valider | Source officielle dans `SOURCES.md` pour France et Israël, ou texte corrigé |
 | ETS-012 | Écrire le détail du prototype : chantier, « Et toi ? », deux minutes tout de suite (`recherche/2027-01-01-blogs.md`) | Claude | prêt | `docs/specs/prototype-habitude.md`, sans code |
 | ETS-013 | Comparer de près 5 concurrents : Finch, Habitica, Forest, Fabulous, Life Quest Journal | Claude | prêt | Un tableau sourcé : boucle, prix, plaintes, ce qu'on fait mieux |
-| ETS-014 | Lisibilité : grandes tailles de texte, contraste, lecteur d'écran | Claude | prêt | Liste des défauts, puis corrections testées |
+| ETS-014 | Lisibilité : taille des textes, contraste, taille des boutons | Claude | à valider | Aucun défaut dans la partie jouée, en 3 langues et en grands textes |
+| ETS-020 | Lecteur d'écran (VoiceOver, TalkBack) : voir ce que Godot 4.7 permet sur téléphone, puis nommer les boutons | Claude | prêt | Réponse sourcée ; un bouton lu à voix haute sur un vrai téléphone |
 | ETS-015 | Relire tous les textes anglais, puis hébreux, par lots de 30 | Claude | prêt | Corrections listées ; la relecture par un natif reste à faire |
 | ETS-016 | Version iPhone : retirer les demandes vides caméra et photos, remplir celle du micro | Claude | à valider | Aucune demande vide dans l'app fabriquée |
 | ETS-017 | Écrire 30 missions « Bouger », chacune avec une version de 2 minutes | Claude | bloqué : Q4 | Relues avec la skill `concevoir-habitude` |

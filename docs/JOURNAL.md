@@ -31,3 +31,4 @@
 - Blogs et forums ouverts lus, car Reddit est bloqué. Trois idées retenues pour le prototype : chantier choisi par le joueur, « Et toi ? » le soir, deux minutes tout de suite.
 - Sept textes de droit, d'argent et d'aide sourcés pour la France et Israël. Deux corrigés : découvert et fiche de paie.
 - Sources relues directement. Shai joue seul pour l'instant, sur iPhone ; `make ios` règle l'équipe Apple du Mac sans l'écrire dans le dépôt.
+- Lisibilité : boutons d'au moins 44 points, choix bloqués plus contrastés, onglets jamais coupés. Le test joue maintenant à la taille d'un iPhone et refuse ces défauts.
