@@ -29,3 +29,4 @@
 - iPhone : demandes caméra et photos retirées. Le micro garde un texte, car le moteur Godot contient la fonction ; une demande vide arrête maintenant la fabrication.
 - Shai a choisi le public : 15-25 ans.
 - Blogs et forums ouverts lus, car Reddit est bloqué. Trois idées retenues pour le prototype : chantier choisi par le joueur, « Et toi ? » le soir, deux minutes tout de suite.
+- Sept textes de droit, d'argent et d'aide sourcés pour la France et Israël. Deux corrigés : découvert et fiche de paie.

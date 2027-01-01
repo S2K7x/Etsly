@@ -77,7 +77,7 @@ cv|A CV shows evidence|An activity, a helping hand or a project all count as exp
 credit|The total cost of credit|Look at the total to pay back, not just the small monthly amount.
 occasion|New or second-hand|Second-hand costs less at first. An old appliance may use more power.
 engagement|Commitment|Leaving a contract early can be expensive. Read the length before you sign.
-decouvert|The overdraft|Going below zero can add fees. The earlier you tell someone, the more solutions there are.
+decouvert|The overdraft|Going below zero can cost you fees, or get a payment refused. The earlier you tell someone, the more solutions there are.
 hameconnage|The fake message|It rushes you and gives you a link. Use the site or app you already know instead.
 voix|A voice can be copied|A familiar voice doesn't prove anything any more. Hang up, then call the person back on their real number.
 motdepasse|One password per account|If one gets stolen, the others stay locked. Long beats complicated. A password manager remembers them for you.
@@ -88,7 +88,7 @@ proprietaire|Who fixes what?|The tenant looks after the place. Big repairs are o
 assurance|What insurance is for|You pay a little often, so you don't pay a fortune one day. Read what isn't covered. In some countries, tenants must have it.
 coussin|The safety cushion|A little money set aside turns a disaster into a nuisance.
 budget|Making a budget|First what you must pay, then the cushion, then the treats. Free help exists.
-fiche_paie|Gross and net|Gross is your pay before deductions. Net is what reaches your account. A mistake gets fixed if you point it out.
+fiche_paie|Gross and net|Gross is your pay before deductions. Net is what reaches your account. See a mistake? Report it quickly, in writing.
 droits|Your hours have rules|Rest, extra hours, contract: the law sets limits. They depend on the country.
 essai|The free trial|Many trials start charging by themselves. Set a reminder two days before the end.
 prix|The fake crossed-out price|A countdown is there to stop you comparing. Check the price elsewhere first.

@@ -11,4 +11,22 @@
 
 Le « mot secret en famille » est un conseil courant, pas une consigne officielle de la FTC.
 
-**À faire relire par une personne compétente avant la sortie** : `proprietaire`, `droits`, `image`, `fiche_paie`, `decouvert`, `parler`, `secours`. Ces textes restent généraux et renvoient au pays, mais n'ont pas encore de source par pays.
+## Droit, argent et aide : France et Israël
+
+Les textes du jeu restent généraux, parce que les règles changent selon le pays. Ces sources montrent qu'ils sont justes dans les deux premiers pays visés.
+**Bercy** (découvert) a été lue directement ; les autres pages ont été lues à travers la recherche web, à rouvrir pendant la relecture.
+
+| Découverte | France | Israël |
+|---|---|---|
+| `proprietaire` | Entretien et petites réparations : locataire. Grosses réparations et usure : propriétaire. https://www.anil.org/parole-expert-logement-locataire-qui-paie-les-reparations/ | Le propriétaire répare un défaut non négligeable, sauf usage anormal par le locataire. https://www.kolzchut.org.il/he/תיקון_ליקויים_בדירה_מושכרת |
+| `droits` | 11 h de repos entre deux journées, 12 h entre 16 et 18 ans. https://travail-emploi.gouv.fr/le-temps-de-travail-des-jeunes-de-moins-de-18-ans | 36 h de repos par semaine, sauf exceptions ; heures en plus payées davantage. https://www.kolzchut.org.il/he/מנוחה_שבועית |
+| `image` | On peut demander le retrait à l'auteur ou au site, qui a un mois pour répondre. https://www.cnil.fr/fr/demander-le-retrait-de-votre-image-en-ligne | Le 105 aide les mineurs ; le retrait n'est pas garanti. https://www.gov.il/he/departments/units/105_call_center |
+| `fiche_paie` | Brut, retenues, net ; contestation possible pendant 3 ans. https://www.service-public.gouv.fr/particuliers/vosdroits/F559 | Le brut et le net doivent figurer sur la fiche. https://www.gov.il/he/pages/labor-wage?chapterIndex=7 |
+| `decouvert` | Agios et frais ; la banque peut aussi refuser l'opération. https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne/decouvert-bancaire-quels-frais-peuvent-vous-etre-factures | Au-delà du plafond, la banque refuse en principe l'opération. https://www.kolzchut.org.il/he/חריגה_ממסגרת_אשראי_בחשבון_עובר_ושב |
+| `parler` | Fil Santé Jeunes, 12-25 ans, 0 800 235 236 ; détresse : 3114. https://www.ameli.fr/assure/sante/jeunes-16-25-ans/souffrance-psychique/se-faire-aider | ERAN, 1201, jour et nuit. https://www.eran.org.il/services/ |
+| `secours` | 15, 17, 18 ou 112 ; raccrocher seulement quand on te le dit. https://www.securite-civile.interieur.gouv.fr/sengager/engagement-citoyen/se-former-aux-gestes-qui-sauvent | 101 (MDA) ; attendre que le centre termine l'appel. https://www.mdais.org/101/howto-ambulance |
+
+**Corrigé grâce à ces sources :** `decouvert` oubliait le paiement refusé ; `fiche_paie` promettait qu'une erreur serait corrigée.
+
+**Reste à faire (ETS-034) :** relecture par une personne compétente avant la sortie. Ceci n'est pas un avis juridique ou médical.
+**Idée (ETS-019) :** afficher les vrais numéros d'aide du pays dans `parler` et `secours`.

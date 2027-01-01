@@ -34,7 +34,7 @@ On passe à la suite quand le critère est atteint, pas à une date. Une tâche 
 | ID | Tâche | Qui | État | Réussi quand |
 |---|---|---|---|---|
 | ETS-010 | Adoucir le début des sons `pas` et `pose` (petit clic) | Claude | à valider | Le premier échantillon est proche de 0, un test le vérifie |
-| ETS-011 | Sourcer par pays `proprietaire`, `droits`, `image`, `fiche_paie`, `decouvert`, `parler`, `secours` | Claude | prêt | Source officielle dans `SOURCES.md` pour France et Israël, ou texte corrigé |
+| ETS-011 | Sourcer par pays `proprietaire`, `droits`, `image`, `fiche_paie`, `decouvert`, `parler`, `secours` | Claude | à valider | Source officielle dans `SOURCES.md` pour France et Israël, ou texte corrigé |
 | ETS-012 | Écrire le détail du prototype : chantier, « Et toi ? », deux minutes tout de suite (`recherche/2027-01-01-blogs.md`) | Claude | prêt | `docs/specs/prototype-habitude.md`, sans code |
 | ETS-013 | Comparer de près 5 concurrents : Finch, Habitica, Forest, Fabulous, Life Quest Journal | Claude | prêt | Un tableau sourcé : boucle, prix, plaintes, ce qu'on fait mieux |
 | ETS-014 | Lisibilité : grandes tailles de texte, contraste, lecteur d'écran | Claude | prêt | Liste des défauts, puis corrections testées |
@@ -42,6 +42,7 @@ On passe à la suite quand le critère est atteint, pas à une date. Une tâche 
 | ETS-016 | Version iPhone : retirer les demandes vides caméra et photos, remplir celle du micro | Claude | à valider | Aucune demande vide dans l'app fabriquée |
 | ETS-017 | Écrire 30 missions « Bouger », chacune avec une version de 2 minutes | Claude | bloqué : Q4 | Relues avec la skill `concevoir-habitude` |
 | ETS-018 | Moteur des habitudes dans `regles/`, sans affichage, avec tests | Claude | bloqué : ETS-012 validé | Aucune perte de progrès possible après une absence |
+| ETS-019 | Afficher les numéros d'aide du pays dans `parler` et `secours` (France, Israël, sinon « cherche le numéro de ton pays ») | Claude | bloqué : accord de Shai, car une erreur ici serait grave | Numéros relus par Shai, source officielle de moins de 3 mois |
 
 ### Bêta (il faut des personnes)
 | ID | Tâche | Qui | État | Réussi quand |
