@@ -1,6 +1,6 @@
 # Etsly
 
-Jeu mobile en pixel art isométrique : un simulateur de vie de 18 à 20 ans. Il doit devenir une app qui aide la personne à progresser dans sa **vraie** vie. Godot 4.7.2, GDScript, sans réseau. Shai décide ; lui parler en français simple.
+Jeu mobile en pixel art isométrique : un simulateur de vie de 18 à 20 ans, pour les 15-25 ans. Il doit devenir une app qui aide la personne à progresser dans sa **vraie** vie. Godot 4.7.2, GDScript, sans réseau. Shai décide ; lui parler en français simple.
 
 ## Par où commencer
 
@@ -34,7 +34,7 @@ Dans le cloud : `sh outils/installe_linux.sh`, puis `export GODOT="$HOME/.local/
 - Aucun choix ne doit être « le bon » évident. Un test refuse un choix pire que les autres partout. Pas de morale.
 - Chaque événement garde un choix possible avec 0 pièce. Le choix prudent n'est jamais réservé aux riches.
 - Un fait de santé, d'argent ou de droit a une source dans `docs/SOURCES.md`.
-- Pas de compte, de publicité, d'achat, de statistiques envoyées ni de réseau tant que Q1 et Q3 sont ouvertes dans `DECISIONS.md`.
+- Pas de compte, de publicité, d'achat, de statistiques envoyées ni de réseau tant que Q3 est ouverte dans `DECISIONS.md`.
 - Tout texte affiché passe par `UI.T(...)` et existe dans `trad/ui.src`.
 - Le dépôt est **public** : aucun secret, aucune donnée personnelle, aucun nom de testeur.
 - Ne jamais affaiblir un test pour le faire passer.

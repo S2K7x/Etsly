@@ -32,6 +32,8 @@ RevenueCat observe pour les apps gratuites un revenu médian de 0,38 $ par insta
 Apple prend 15 % aux petits développeurs inscrits à son programme. Il reste à payer le compte développeur et les impôts.
 Conclusion : **la priorité est que les gens restent et en parlent**. Le prix vient après.
 
+**Attention :** un créateur raconte 35 238 installations en 3 ans et seulement 20 abonnés ; ses plus grands fans ne payaient pas (`recherche/2027-01-01-blogs.md`). On vérifie l'envie de payer avant de coder l'achat.
+
 ## Règles à respecter
 - Catégorie Enfants d'Apple : achats derrière un contrôle parental, pas de publicité ni de mesure d'audience par un tiers.
 - Annuler doit être aussi simple que s'abonner. Prévenir avant la fin d'un essai.

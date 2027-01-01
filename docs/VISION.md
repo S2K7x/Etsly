@@ -5,6 +5,8 @@ Statut : **proposition à discuter avec Shai** (2027-01-01). Ce qui est décidé
 ## En une phrase
 Ton personnage vit sa vie dans le jeu. Toi, tu améliores la tienne. Chaque vrai progrès change ta maison.
 
+**Pour qui :** les 15-25 ans, au moment où l'on commence à décider seul.
+
 ## Le problème
 - Les apps d'habitudes ressemblent à une liste de corvées. On rate un jour, on culpabilise, on arrête.
 - Les apps-jeux finissent par récompenser le jeu, pas la vraie vie.

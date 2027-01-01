@@ -1,6 +1,6 @@
 # Faire tester le jeu
 
-Accord d'un parent pour les mineurs. Pas de nom, pas d'enregistrement : on note à la main « Joueur 1, 13 ans ».
+Accord d'un parent pour les mineurs. Pas de nom, pas d'enregistrement : on note à la main « Joueur 1, 15-17 ans ».
 
 1. Donner le téléphone et dire seulement : « Joue comme tu veux. »
 2. Ne pas aider pendant 10 minutes. Noter chaque hésitation de plus de 10 secondes, et où.

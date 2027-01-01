@@ -23,3 +23,9 @@
 - Nouvelle direction de Shai : aider la personne dans sa vraie vie. Recherche faite, proposition dans `VISION.md`, rien n'est codé.
 - Ajouté : roadmap unique, skills, protections, vérification sur GitHub, routine de nuit.
 - Limite : Reddit refuse l'accès à Claude ; les avis viennent d'autres sources.
+
+## 2027-01-01 — Sons sans clic, demandes iPhone, public choisi
+- `pas` et `pose` commençaient à 17 % et 31 % du volume maximum : montée de 3 ms ajoutée. Un test refuse tout son qui commence ou finit brusquement.
+- iPhone : demandes caméra et photos retirées. Le micro garde un texte, car le moteur Godot contient la fonction ; une demande vide arrête maintenant la fabrication.
+- Shai a choisi le public : 15-25 ans.
+- Blogs et forums ouverts lus, car Reddit est bloqué. Trois idées retenues pour le prototype : chantier choisi par le joueur, « Et toi ? » le soir, deux minutes tout de suite.
