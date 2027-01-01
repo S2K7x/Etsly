@@ -35,5 +35,5 @@
 
 ## 2027-01-02 — Le prototype d'habitude, sur le papier
 - Écrit : `specs/prototype-habitude.md` (écrans, textes, règles, cas limites, test sur 14 jours). Rien n'est codé.
-- Essayé : la règle des morceaux sur toutes les suites de 14 jours, et la place des 15 objets dans la pièce.
+- Essayé : la règle des morceaux sur toutes les suites de 14 jours, et la place des 15 objets dans la pièce (216 états). La relecture a montré qu'il faut une place fixe par objet.
 - Attend Shai : l'accord sur ce document, Q4, et « Mon coin » dans une pièce à part plutôt que dans celle de la vie.
